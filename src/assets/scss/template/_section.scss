@@ -1,0 +1,18 @@
+@use '../variables' as v;
+@use '../mixin' as m;
+
+.section {
+  width: 100%;
+  padding-top: 0;
+  padding-bottom: 0;
+  @include m.for-size(devices) {
+    padding: 0 1em;
+  }
+  @include m.for-size(laptop) {
+    padding: 0 1em;
+  }
+  @include m.for-size(desktop) {
+    width: calc(v.$laptop - 17px);
+    padding: 0;
+  }
+}

@@ -1,0 +1,9 @@
+@use '../mixin' as m;
+
+.contained-burger {
+  @include m.for-size(devices) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

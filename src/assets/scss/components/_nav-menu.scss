@@ -1,0 +1,16 @@
+@use '../mixin' as m;
+
+.nav-menu_top {
+  @include m.for-size(devices) {
+    width: 46px;
+    height: 36px;
+    padding-right: 10px;
+    padding-left: 0px;
+  }
+}
+.nav-menu__item {
+  margin-right: 1.8em;
+  &:last-child {
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,48 @@
+/* Colors */
+$white: #ffffff !default;
+$whiteOpacity85: rgba(255, 255, 255, 0.85) !default; // a white:hover, input border
+$whiteOpacity70: rgba(255, 255, 255, 0.7) !default;  // a white:active, slider bg
+$whiteOpacity60: rgba(255, 255, 255, 0.6) !default;  // a white:focus
+$black: #101010 !default;
+$blackOpacity85: rgba(16, 16, 16, 0.85) !default;
+$blackOpacity70: rgba(16, 16, 16, 0.7) !default;
+$blackOpacity60: rgba(16, 16, 16, 0.6) !default;
+
+/* Color scheme */
+$primary: $black !default; /* Используется для самых важных элементов: кнопок призыва к действию (CTA), активных состояний или логотипа */
+$secondary: navy !default; /* Дополняет основной. Он менее броский и используется для того, чтобы выделить элементы второго порядка, не перетягивая внимание на себя */
+$accent: yellow !default; /* яркий, контрастный цвет, который используется точечно */
+
+$background: $white !default; /* Цвета для карточек, панелей и общего фона страницы. Обычно это оттенки белого, серого или очень темные тона */
+$backgroundHover: lightgray !default;
+$error: red !default; /* Для сообщений об ошибках и деструктивных действий */
+$success: green !default; /* Для уведомлений об удачном завершении операции */
+$warning: orange !default; /* Для привлечения внимания к возможным проблемам. */
+$info: lightblue !default; /* Для справочных сообщений */
+
+/* On-[Color] (Цвет «на» чем-то): Например, On-Primary — это цвет текста, который будет читабельным на основном фоне */
+$primaryText: $black !default; /* Самый контрастный цвет для заголовков и основного чтения */
+$secondaryText: gray !default; /* Более блеклый (серый) для подписей, дат и пояснений */
+$disabled: darkgray !default; /* Совсем светлый для неактивных кнопок или подсказок в полях ввода */
+$shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !default;
+$border-color: lightgray !default;
+
+/* Fonts */
+$titleFontFamily: 'Roboto Slab', "Roboto", "Palatino Linotype", "Georgia", "Garamond", "Bookman Old Style", "Arial", serif !default;
+$fontSizeLogo: 1.8em !default;
+$fontSizeTitle2: 1.4em !default;
+$fontSizeTitle3: 1.2em !default;
+$fontSizeTitle4: 1em !default;
+$fontSizeSmall: 0.8em !default;
+$lineHeight-standart: 120% !default;
+$lineHeight-incr: 175% !default;
+
+/* Breakpoints */
+$small-phone: 320px !default;
+$phone: 480px !default;
+$tablet: 768px !default;
+$laptop: 1024px !default;
+$desktop: 1200px !default;
+
+/* Transitions */
+$transition-speed: 0.2s !default;

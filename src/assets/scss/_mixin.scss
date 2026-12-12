@@ -1,0 +1,19 @@
+@use 'variables' as v;
+
+@mixin for-size($range) {
+  @if $range == small-phone {
+    @media screen and (max-width: v.$small-phone) { @content; }
+  } @else if $range == phone {
+    @media screen and (max-width: v.$phone) { @content; }
+  } @else if $range == tablet {
+    @media screen and (min-width: #{v.$phone + 1}) and (max-width: v.$tablet) { @content; }
+  } @else if $range == laptop {
+    @media screen and (min-width: #{v.$tablet + 1}) { @content; }
+  } @else if $range == desktop {
+    @media screen and (min-width: #{v.$laptop + 1}) { @content; }
+  } @else if $range == XLscreen {
+    @media screen and (min-width: #{v.$desktop + 1}) { @content; }
+  } @else if $range == devices {
+    @media screen and (max-width: v.$tablet) { @content; }
+  }
+}

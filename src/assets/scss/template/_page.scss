@@ -1,0 +1,10 @@
+@use '../mixin' as m;
+
+.page {
+  @include m.for-size(devices) {
+    padding-top: 10px;
+  }
+  @include m.for-size(laptop) {
+    padding-top: 40px;
+  }
+}

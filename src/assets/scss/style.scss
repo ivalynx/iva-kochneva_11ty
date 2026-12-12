@@ -1,5 +1,3 @@
-@import './variables';
-@import './mixin';
-@import './reset';
-@import './template';
-@import './pageComponents';
+@use 'reset';
+@use 'template';
+@use 'pageComponents';

@@ -1,0 +1,28 @@
+@use '../variables' as v;
+
+.list-define {
+  & & {
+    margin-top: 0.75em;
+  }
+}
+%list-define__item {
+  margin-bottom: 0.5em;
+}
+.list-define__term {
+  @extend %list-define__item;
+  margin-top: 0.75em;
+  display: list-item;
+  font-family: v.$titleFontFamily;
+  font-size: v.$fontSizeTitle3;
+  list-style: circle inside none;
+  &:first-child {
+    margin-top: 0;
+  }
+}
+.list-define__defines {
+  margin-left: 1.75em;
+  @extend %list-define__item;
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}
