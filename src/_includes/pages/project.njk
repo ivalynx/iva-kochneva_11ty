@@ -1,0 +1,64 @@
+---
+layout: base.njk
+---
+
+{% set project_name = project_title or title %}
+
+<article class="container__item section project">
+  <h1 class="title title_2">{{ project_name }}</h1>
+
+  {% if details_list %}
+    <dl class="list-define project__details">
+      {% for item in details_list %}
+        <dt class="list-define__term">{{ item.term }}</dt>
+        {% if item.definition | is_string %}
+          <dd class="list-define__defines">{{ item.definition | safe }}</dd>
+        {% else %}
+          {% for def in item.definition %}
+            <dd class="list-define__defines">{{ def | safe }}</dd>
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </dl>
+  {% endif %}
+
+  {% if content and content | trim %}
+    <div class="project__description">
+      {{ content | safe }}
+    </div>
+  {% endif %}
+
+  {% if result_url %}
+    <p class="project__result">
+      <a href="{{ result_url }}" class="project__result-link" target="_blank" rel="nofollow noopener noreferrer">{{ result_label or view_project_label }}</a>
+    </p>
+  {% endif %}
+
+  {% if gallery %}
+    <dl class="gallery project__gallery">
+      {% for item in gallery %}
+        {% set alt_text = project_name %}
+        {% if item.caption_title %}
+          {% set alt_text = project_name + ": " + item.caption_title %}
+        {% elseif item.caption_text %}
+          {% set alt_text = project_name + ": " + item.caption_text %}
+        {% endif %}
+
+        <dt class="gallery__image">
+          <picture>
+            <img src="{{ item.image }}" alt="{{ alt_text }}">
+          </picture>
+        </dt>
+        <dd class="gallery__caption">
+          {% if item.caption_title and item.caption_text %}
+            <strong class="gallery__caption-title">{{ item.caption_title }}</strong> {{ item.caption_text }}
+          {% elseif item.caption_title %}
+            <strong class="gallery__caption-title">{{ item.caption_title }}</strong>
+          {% elseif item.caption_text %}
+            {{ item.caption_text }}
+          {% endif %}
+        </dd>
+      {% endfor %}
+    </dl>
+  {% endif %}
+</article>
