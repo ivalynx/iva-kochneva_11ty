@@ -4,13 +4,20 @@
   font-family: v.$titleFontFamily;
 }
 
+main h1,
+.project h1,
 .title_2 {
+  font-family: v.$titleFontFamily;
   font-size: v.$fontSizeTitle2;
+  padding-left: 0.65em;
+  border-left: 3px solid var(--accent-primary);
 }
+
 .title_3 {
   font-size: v.$fontSizeTitle3;
   font-weight: lighter;
 }
+
 .title_4 {
   font-size: v.$fontSizeTitle4;
   font-weight: lighter;

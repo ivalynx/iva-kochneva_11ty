@@ -1,23 +1,31 @@
 :root {
   /* Базовая светлая тема */
   --bg-linen: #edeae0;
-  --surface-card: rgba(252, 250, 246, 0.93);
+  --surface-header: rgba(245, 241, 232, 0.90);
+  --surface-main: rgba(253, 252, 249, 0.88);
+  --surface-footer: rgba(239, 234, 223, 0.90);
+  --surface-card: rgba(255, 255, 255, 0.65);
+
   --text-primary: #141414;
   --text-secondary: #524f49;
   --border-subtle: #cfc9bc;
   --border-strong: #a49e92;
 
   /* Базовые акценты (Главная страница) */
-  --accent-primary: #1d3557;     /* Кубовый индиго */
-  --accent-secondary: #8c5a2b;   /* Натуральная охра */
-  --accent-soft: #e8eef5;        /* Мягкий фон плашек */
+  --accent-primary: #1d3557;
+  --accent-secondary: #8c5a2b;
+  --accent-soft: #e8eef5;
 }
 
 /* Автоматическая тёмная тема по системным настройкам */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg-linen: #191815;
-    --surface-card: rgba(30, 28, 25, 0.92);
+    --surface-header: rgba(35, 33, 29, 0.90);
+    --surface-main: rgba(28, 27, 24, 0.88);
+    --surface-footer: rgba(22, 21, 18, 0.92);
+    --surface-card: rgba(42, 40, 35, 0.72);
+
     --text-primary: #f2efe9;
     --text-secondary: #b5b0a6;
     --border-subtle: #3d3a33;
@@ -32,7 +40,11 @@
 /* Принудительная тёмная тема от пользователя */
 :root[data-theme="dark"] {
   --bg-linen: #191815;
-  --surface-card: rgba(30, 28, 25, 0.92);
+  --surface-header: rgba(35, 33, 29, 0.90);
+  --surface-main: rgba(28, 27, 24, 0.88);
+  --surface-footer: rgba(22, 21, 18, 0.92);
+  --surface-card: rgba(42, 40, 35, 0.72);
+
   --text-primary: #f2efe9;
   --text-secondary: #b5b0a6;
   --border-subtle: #3d3a33;
@@ -47,19 +59,21 @@
    Раздел: ВЕБ-САЙТЫ (Кобальт и охра)
    ========================================================================== */
 body.page-websites {
+  --surface-main: rgba(248, 251, 254, 0.89);
   --accent-primary: #1b4965;
   --accent-secondary: #9c6615;
   --accent-soft: #ebf2f7;
-
-  @media (prefers-color-scheme: dark) {
-    &:not([data-theme="light"]) {
-      --accent-primary: #7cc0e8;
-      --accent-secondary: #eab668;
-      --accent-soft: #1e2c38;
-    }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.page-websites {
+    --surface-main: rgba(25, 31, 36, 0.89);
+    --accent-primary: #7cc0e8;
+    --accent-secondary: #eab668;
+    --accent-soft: #1e2c38;
   }
 }
 :root[data-theme="dark"] body.page-websites {
+  --surface-main: rgba(25, 31, 36, 0.89);
   --accent-primary: #7cc0e8;
   --accent-secondary: #eab668;
   --accent-soft: #1e2c38;
@@ -69,19 +83,21 @@ body.page-websites {
    Раздел: ВЫШИВКА (Марена / терракота)
    ========================================================================== */
 body.page-embroidery {
+  --surface-main: rgba(253, 249, 248, 0.89);
   --accent-primary: #9b2226;
   --accent-secondary: #5c614e;
   --accent-soft: #f9ecec;
-
-  @media (prefers-color-scheme: dark) {
-    &:not([data-theme="light"]) {
-      --accent-primary: #f28482;
-      --accent-secondary: #b7bfa3;
-      --accent-soft: #381e1f;
-    }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.page-embroidery {
+    --surface-main: rgba(34, 26, 26, 0.89);
+    --accent-primary: #f28482;
+    --accent-secondary: #b7bfa3;
+    --accent-soft: #381e1f;
   }
 }
 :root[data-theme="dark"] body.page-embroidery {
+  --surface-main: rgba(34, 26, 26, 0.89);
   --accent-primary: #f28482;
   --accent-secondary: #b7bfa3;
   --accent-soft: #381e1f;
@@ -91,19 +107,21 @@ body.page-embroidery {
    Раздел: АРТ (Сливовый икат и старое золото)
    ========================================================================== */
 body.page-art {
+  --surface-main: rgba(252, 248, 251, 0.89);
   --accent-primary: #6d1a4c;
   --accent-secondary: #8c6d1f;
   --accent-soft: #f5ecf2;
-
-  @media (prefers-color-scheme: dark) {
-    &:not([data-theme="light"]) {
-      --accent-primary: #e598c7;
-      --accent-secondary: #e2c06b;
-      --accent-soft: #361a29;
-    }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.page-art {
+    --surface-main: rgba(33, 25, 31, 0.89);
+    --accent-primary: #e598c7;
+    --accent-secondary: #e2c06b;
+    --accent-soft: #361a29;
   }
 }
 :root[data-theme="dark"] body.page-art {
+  --surface-main: rgba(33, 25, 31, 0.89);
   --accent-primary: #e598c7;
   --accent-secondary: #e2c06b;
   --accent-soft: #361a29;

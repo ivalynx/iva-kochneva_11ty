@@ -3,20 +3,30 @@
 
 .section {
   width: 100%;
-  padding-top: 0;
-  padding-bottom: 0;
+  max-width: calc(v.$laptop - 17px);
   margin-top: 0;
   margin-right: auto;
   margin-left: auto;
   margin-bottom: 1.5em;
-  @include m.for-size(devices) {
-    padding: 0 1em;
-  }
+  padding: 1.25em 1em;
+  background-color: var(--surface-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+
   @include m.for-size(laptop) {
-    padding: 0 1em;
+    padding: 1.5em 2em;
   }
-  @include m.for-size(desktop) {
-    width: calc(v.$laptop - 17px);
-    padding: 0;
-  }
+}
+
+/* Отдельный оттенок для шапки */
+.header.section {
+  background-color: var(--surface-header);
+  margin-top: 1.5em;
+}
+
+/* Отдельный оттенок для блока контактов и подвала */
+#contacts.section,
+footer .section {
+  background-color: var(--surface-footer);
 }

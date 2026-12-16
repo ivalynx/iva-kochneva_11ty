@@ -117,11 +117,20 @@ body {
 }
 
 a {
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+  color: var(--accent-primary);
+  vertical-align: baseline;
+  background: transparent;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
+  text-underline-offset: 0.18em;
   text-decoration-color: currentColor;
-  transition: 150ms ease-in-out;
-  &:hover {
+  transition: color 150ms ease-in-out;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--accent-secondary);
     text-decoration: none;
   }
 }

@@ -14,10 +14,14 @@
   & .logotype {
     grid-area: logo;
   }
-  & .lang-switcher {
-    grid-area: locales;
-    justify-self: end;
+  & .header__controls { 
+    grid-area: locales; 
+    justify-self: end; 
+    display: flex; 
+    align-items: center; 
+    gap: 0.5rem; 
   }
+
   & .main-menu {
     grid-area: nav;
     width: 100%;
