@@ -25,7 +25,6 @@ layout: base.njk
     {% for service in services_list %}
       <dt class="list-define__term">{{ service.title }}</dt>
       <dd class="list-define__defines">
-        {# Выводим описание, если оно есть #}
         {% if service.desc %}
           {{ service.desc | safe }}
         {% endif %}
@@ -54,18 +53,61 @@ layout: base.njk
   </dl>
 </article>
 
-<article class="container__item section" id="portfolio">
-  <h2 class="title title_2">{{ portfolio_title }}</h2>
-  <dl class="gallery">
-    {% for entry in portfolio %}
-      <dt class="gallery__image">
-        {# <img eleventy:formats="webp" src="/assets/img/{{ entry.image }}" alt="{{ entry.title }}"> #}
-      </dt>
-      <dd class="gallery__title">
-        {{ entry.title }}
-        <a href="websites/{{ entry.link }}">{{ more }}</a>
+{% if prices_list %}
+<article class="container__item section" id="prices">
+  <h2 class="title title_2">{{ prices_title }}</h2>
+  <dl>
+    {% for group in prices_list %}
+      <dt class="title title_3">{{ group.title }}</dt>
+      <dd>
+        <dl class="list-define">
+          {% for tariff in group.items %}
+            <dt class="list-define__term title title_4">{{ tariff.title }}</dt>
+            <dd class="list-define__defines">{{ tariff.desc | safe }}</dd>
+          {% endfor %}
+        </dl>
       </dd>
     {% endfor %}
   </dl>
 </article>
-debug: {{ more | dump }}
+{% endif %}
+
+{% set projects = collections.website_project | by_lang(lang) %}
+
+<article class="container__item section" id="portfolio">
+  <h2 class="title title_2">{{ portfolio_title }}</h2>
+  <dl class="gallery">
+    {% if projects.length %}
+      {% for project in projects %}
+        {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+        {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
+
+        <div class="gallery__item">
+          {% if cover_image %}
+            <dt class="gallery__image">
+              <picture>
+                <img src="{{ cover_image }}" alt="{{ cover_alt }}">
+              </picture>
+            </dt>
+          {% endif %}
+          <dd class="gallery__title">
+            {{ project.data.project_title or project.data.title }}
+            <a href="{{ project.url }}">{{ more }}</a>
+          </dd>
+        </div>
+      {% endfor %}
+    {% elseif portfolio %}
+      {% for entry in portfolio %}
+        <div class="gallery__item">
+          <dt class="gallery__image">
+            {# <picture><img src="{{ entry.image }}" alt="{{ entry.alt_text or entry.title }}"></picture> #}
+          </dt>
+          <dd class="gallery__title">
+            {{ entry.title }}
+            <a href="{% if lang == 'bg' %}/websites/{{ entry.link }}/{% else %}/{{ lang }}/websites/{{ entry.link }}/{% endif %}">{{ more }}</a>
+          </dd>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </dl>
+</article>

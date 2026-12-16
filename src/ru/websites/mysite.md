@@ -1,7 +1,8 @@
 ---
-layout: pages/project.njk
 lang: ru
 translationKey: "project-mysite"
+order: 5
+tags": ["website_project"]
 title: "iva-kochneva.eu"
 project_title: "iva-kochneva.eu"
 details_list:
@@ -28,6 +29,7 @@ result_url: "https://github.com/ivalynx/iva-kochneva"
 result_label: "Репозиторий на GitHub"
 gallery:
   - image: "/assets/img/projects/mysite/1.png"
+    alt_text: "Первый экран первой версии сайта-портфолио iva-kochneva.eu"
     caption_title: ""
     caption_text: ""
 ---

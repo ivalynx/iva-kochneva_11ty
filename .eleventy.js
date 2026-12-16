@@ -14,7 +14,7 @@ export default function(eleventyConfig) {
     if (!content) return "";
     return mdParser ? mdParser.render(String(content)) : String(content);
   });
-  
+
   eleventyConfig.addPlugin(EleventyI18nPlugin, {
     defaultLanguage: "bg", // Основной язык (в корне)
     errorMode: "allow-fallback",
@@ -54,6 +54,13 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addFilter("is_string", function(obj) {
     return typeof obj === 'string';
+  });
+
+  eleventyConfig.addFilter("by_lang", function(collection, lang) {
+    if (!Array.isArray(collection)) return [];
+    return collection
+      .filter((item) => item.data.lang === lang)
+      .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999));
   });
 
   return {

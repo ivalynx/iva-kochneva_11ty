@@ -1,0 +1,4 @@
+{
+  "layout": "pages/project.njk",
+  "tags": ["website_project"]
+}
