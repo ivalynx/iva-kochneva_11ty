@@ -5,6 +5,8 @@ eleventyExcludeFromCollections: true
 layout: pages/project.njk
 lang: ru
 translationKey: "project-<slug>"
+tags: []
+order: NUMBER
 title: "Название работы"
 project_title: "Название работы"
 details_list:
