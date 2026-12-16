@@ -10,9 +10,20 @@ details_list:
   - term: "Задача"
     definition: "Сделать сайт-портфолио."
   - term: "Этапы работы"
-    definition: "<ol class='list numbered-list'><li>Отрисовала в <a href='https://www.figma.com/file/RCm9C9mPESClV56d38wxFt/%D0%92%D0%B8%D0%B7%D0%B8%D1%82%D0%BA%D0%B0?type=design&node-id=0%3A1&mode=design&t=jyOdlJrl98XwR0Sn-1' target='_blank' rel='nofollow noopener noreferrer'>Figma</a> лаконичный дизайн, который потом будет удобно украшать и расширять.</li><li>Выбрала платформу GitHub Pages из-за<ul class='list bullet-list'><li>удобства работы;</li><li>демонстрации навыков;</li><li>экономии на хостинге.</li></ul></li><li>Сделала сайт на связке HTML+SaSS+webpack с использованием БЭМ-метолодогии.</li><li>Самостоятельно настроила сборку webpack с оптимизацией графики.</li><li>Выложила проект на <a href='https://github.com/ivalynx/iva-kochneva' target='_blank' rel='nofollow noopener noreferrer'>GitHub</a>.</li><li>Семантическая вёрстка: в том числе использование тега details для пояснений.</li></ol>"
+    definition: |
+      1. Отрисовала в [Figma](https://www.figma.com/file/RCm9C9mPESClV56d38wxFt/%D0%92%D0%B8%D0%B7%D0%B8%D1%82%D0%BA%D0%B0?type=design&node-id=0%3A1&mode=design&t=jyOdlJrl98XwR0Sn-1) лаконичный дизайн, который потом будет удобно украшать и расширять.
+      2. Выбрала платформу GitHub Pages из-за:
+         - удобства работы;
+         - демонстрации навыков;
+         - экономии на хостинге.
+      3. Сделала сайт на связке HTML+SaSS+webpack с использованием БЭМ-метолодогии.
+      4. Самостоятельно настроила сборку webpack с оптимизацией графики.
+      5. Выложила проект на [GitHub](https://github.com/ivalynx/iva-kochneva).
+      6. Семантическая вёрстка: в том числе использование тега details для пояснений.
   - term: "Планируемые обновления"
-    definition: "<ul class='list bullet-list'><li>Английская и болгарская локализации</li><li>Страница о вышивке</li></ul>"
+    definition: |
+      - Английская и болгарская локализации
+      - Страница о вышивке
 result_url: "https://github.com/ivalynx/iva-kochneva"
 result_label: "Репозиторий на GitHub"
 gallery:
