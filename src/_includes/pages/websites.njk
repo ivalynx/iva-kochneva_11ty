@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 
-<article class="container__item section" id="advantages">
+<article class="section" id="advantages">
   <p>{{ advantages_before }}</p>
   <details class="details">
     <summary class="details__summary">
@@ -18,7 +18,7 @@ layout: base.njk
   <p>{{ advantages_after }}</p>
 </article>
 
-<article class="container__item section" id="services">
+<article class="section" id="services">
   <h2 class="title title_2">{{ services_before }}</h2>
   
   <dl class="list-define">
@@ -54,7 +54,7 @@ layout: base.njk
 </article>
 
 {% if prices_list %}
-<article class="container__item section" id="prices">
+<article class="section" id="prices">
   <h2 class="title title_2">{{ prices_title }}</h2>
   <dl>
     {% for group in prices_list %}
@@ -74,7 +74,7 @@ layout: base.njk
 
 {% set projects = collections.website_project | by_lang(lang) %}
 
-<article class="container__item section" id="portfolio">
+<article class="section" id="portfolio">
   <h2 class="title title_2">{{ portfolio_title }}</h2>
   <dl class="gallery">
     {% if projects.length %}
