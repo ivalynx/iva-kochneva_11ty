@@ -5,70 +5,77 @@
   .burger-menu {
     display: none;
   }
+
   .burger-menu__item {
     font-size: 1em;
     font-weight: 400;
     line-height: 16px;
     text-decoration: none;
     text-transform: uppercase;
-    color: v.$black;
-    &:hover {
-      color: v.$blackOpacity85;
+    color: var(--text-primary);
+    transition: color 0.2s ease, border-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--accent-primary);
     }
-    &:focus {
-      color: v.$blackOpacity70;
-    }
+
     &:active {
-      color: v.$blackOpacity60;
+      color: var(--accent-secondary);
     }
+
     &:visited {
-      color: v.$black;
+      color: var(--text-primary);
     }
   }
+
   .showOnlyHeader {
     height: 100vh;
     overflow: hidden;
   }
+
   .burger-menu_open {
     display: flex;
     flex-direction: column;
     width: 100%;
     height: 100vh;
-    padding-top: 33px;
-    padding-right: 15px;
-    padding-bottom: 33px;
-    padding-left: 15px;
-    position: absolute;
+    padding: 33px 15px;
+    position: fixed;
     top: 0;
     left: 0;
     z-index: 4;
-    background: v.$white;
+    background-color: var(--bg-linen);
+    background-image: linear-gradient(var(--surface-card), var(--surface-card));
+    color: var(--text-primary);
   }
+
   .burger-menu_open__item {
     margin-bottom: 1.2em;
     height: auto;
-    color: v.$black;
+    color: var(--text-primary);
     position: relative;
     z-index: 4;
     font-size: 33px;
     line-height: v.$lineHeight-standart;
+
     &:last-child {
       margin-bottom: 0;
     }
   }
+
   .burger-menu__item_current {
-    color: v.$black;
-    &:hover {
-      color: v.$blackOpacity85;
+    color: var(--accent-primary);
+    font-weight: 600;
+    border-bottom: 2px solid var(--accent-primary);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--accent-secondary);
+      border-bottom-color: var(--accent-secondary);
     }
-    &:focus {
-      color: v.$blackOpacity70;
-    }
-    &:active {
-      color: v.$blackOpacity60;
-    }
+
     &:visited {
-      color: v.$black;
+      color: var(--accent-primary);
     }
   }
 }

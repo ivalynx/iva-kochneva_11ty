@@ -1,8 +1,35 @@
-// @use 'template/page';
 @use 'template/container';
-
+@use 'template/section';
 body {
-  background-image: url(../img/Gemini_Generated_Image_6usvp46usvp46usv.webp);
-  background-color: #EDEAE0;
-  background-repeat: repeat;
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  background-color: var(--bg-linen);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: url(../img/linen-weave.webp);
+    background-repeat: repeat;
+    background-size: 320px 320px;
+    pointer-events: none;
+    opacity: 0.9;
+    transition: filter 0.25s ease, opacity 0.25s ease;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body::before {
+    filter: invert(0.9) hue-rotate(180deg) brightness(0.42) contrast(1.1);
+    opacity: 0.45;
+  }
+}
+
+:root[data-theme="dark"] body::before {
+  filter: invert(0.9) hue-rotate(180deg) brightness(0.42) contrast(1.1);
+  opacity: 0.45;
 }

@@ -1,31 +1,113 @@
-/* Colors */
-$white: #ffffff !default;
-$whiteOpacity85: rgba(255, 255, 255, 0.85) !default; // a white:hover, input border
-$whiteOpacity70: rgba(255, 255, 255, 0.7) !default;  // a white:active, slider bg
-$whiteOpacity60: rgba(255, 255, 255, 0.6) !default;  // a white:focus
-$black: #101010 !default;
-$blackOpacity85: rgba(16, 16, 16, 0.85) !default;
-$blackOpacity70: rgba(16, 16, 16, 0.7) !default;
-$blackOpacity60: rgba(16, 16, 16, 0.6) !default;
+:root {
+  /* Базовая светлая тема */
+  --bg-linen: #edeae0;
+  --surface-card: rgba(252, 250, 246, 0.93);
+  --text-primary: #141414;
+  --text-secondary: #524f49;
+  --border-subtle: #cfc9bc;
+  --border-strong: #a49e92;
 
-/* Color scheme */
-$primary: $black !default; /* Используется для самых важных элементов: кнопок призыва к действию (CTA), активных состояний или логотипа */
-$secondary: navy !default; /* Дополняет основной. Он менее броский и используется для того, чтобы выделить элементы второго порядка, не перетягивая внимание на себя */
-$accent: yellow !default; /* яркий, контрастный цвет, который используется точечно */
+  /* Базовые акценты (Главная страница) */
+  --accent-primary: #1d3557;     /* Кубовый индиго */
+  --accent-secondary: #8c5a2b;   /* Натуральная охра */
+  --accent-soft: #e8eef5;        /* Мягкий фон плашек */
+}
 
-$background: $white !default; /* Цвета для карточек, панелей и общего фона страницы. Обычно это оттенки белого, серого или очень темные тона */
-$backgroundHover: lightgray !default;
-$error: red !default; /* Для сообщений об ошибках и деструктивных действий */
-$success: green !default; /* Для уведомлений об удачном завершении операции */
-$warning: orange !default; /* Для привлечения внимания к возможным проблемам. */
-$info: lightblue !default; /* Для справочных сообщений */
+/* Автоматическая тёмная тема по системным настройкам */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-linen: #191815;
+    --surface-card: rgba(30, 28, 25, 0.92);
+    --text-primary: #f2efe9;
+    --text-secondary: #b5b0a6;
+    --border-subtle: #3d3a33;
+    --border-strong: #615c52;
 
-/* On-[Color] (Цвет «на» чем-то): Например, On-Primary — это цвет текста, который будет читабельным на основном фоне */
-$primaryText: $black !default; /* Самый контрастный цвет для заголовков и основного чтения */
-$secondaryText: gray !default; /* Более блеклый (серый) для подписей, дат и пояснений */
-$disabled: darkgray !default; /* Совсем светлый для неактивных кнопок или подсказок в полях ввода */
-$shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !default;
-$border-color: lightgray !default;
+    --accent-primary: #8ab4f8;
+    --accent-secondary: #e0a96d;
+    --accent-soft: #222c3d;
+  }
+}
+
+/* Принудительная тёмная тема от пользователя */
+:root[data-theme="dark"] {
+  --bg-linen: #191815;
+  --surface-card: rgba(30, 28, 25, 0.92);
+  --text-primary: #f2efe9;
+  --text-secondary: #b5b0a6;
+  --border-subtle: #3d3a33;
+  --border-strong: #615c52;
+
+  --accent-primary: #8ab4f8;
+  --accent-secondary: #e0a96d;
+  --accent-soft: #222c3d;
+}
+
+/* ==========================================================================
+   Раздел: ВЕБ-САЙТЫ (Кобальт и охра)
+   ========================================================================== */
+body.page-websites {
+  --accent-primary: #1b4965;
+  --accent-secondary: #9c6615;
+  --accent-soft: #ebf2f7;
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme="light"]) {
+      --accent-primary: #7cc0e8;
+      --accent-secondary: #eab668;
+      --accent-soft: #1e2c38;
+    }
+  }
+}
+:root[data-theme="dark"] body.page-websites {
+  --accent-primary: #7cc0e8;
+  --accent-secondary: #eab668;
+  --accent-soft: #1e2c38;
+}
+
+/* ==========================================================================
+   Раздел: ВЫШИВКА (Марена / терракота)
+   ========================================================================== */
+body.page-embroidery {
+  --accent-primary: #9b2226;
+  --accent-secondary: #5c614e;
+  --accent-soft: #f9ecec;
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme="light"]) {
+      --accent-primary: #f28482;
+      --accent-secondary: #b7bfa3;
+      --accent-soft: #381e1f;
+    }
+  }
+}
+:root[data-theme="dark"] body.page-embroidery {
+  --accent-primary: #f28482;
+  --accent-secondary: #b7bfa3;
+  --accent-soft: #381e1f;
+}
+
+/* ==========================================================================
+   Раздел: АРТ (Сливовый икат и старое золото)
+   ========================================================================== */
+body.page-art {
+  --accent-primary: #6d1a4c;
+  --accent-secondary: #8c6d1f;
+  --accent-soft: #f5ecf2;
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme="light"]) {
+      --accent-primary: #e598c7;
+      --accent-secondary: #e2c06b;
+      --accent-soft: #361a29;
+    }
+  }
+}
+:root[data-theme="dark"] body.page-art {
+  --accent-primary: #e598c7;
+  --accent-secondary: #e2c06b;
+  --accent-soft: #361a29;
+}
 
 /* Fonts */
 $titleFontFamily: 'Roboto Slab', "Roboto", "Palatino Linotype", "Georgia", "Garamond", "Bookman Old Style", "Arial", serif !default;

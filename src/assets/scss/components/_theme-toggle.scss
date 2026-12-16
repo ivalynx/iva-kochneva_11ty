@@ -1,0 +1,39 @@
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  color: var(--text-primary);
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    background-color: var(--accent-soft);
+  }
+
+  &__icon_sun {
+    display: none;
+  }
+
+  &__icon_moon {
+    display: block;
+  }
+
+  &[aria-pressed="true"] {
+    .theme-toggle__icon_sun {
+      display: block;
+    }
+
+    .theme-toggle__icon_moon {
+      display: none;
+    }
+  }
+}

@@ -1,6 +1,17 @@
-.bgLinenTransparent {
-  margin-left: -2em;
-  margin-right: -2em;
-  padding: 2em;
-  background-color: rgba(255, 255, 255, 0.75);
+.bgLinenTransparent,
+.bg-linen-transparent {
+  margin-left: -1.5rem;
+  margin-right: -1.5rem;
+  padding: 1.5rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+
+  @media screen and (min-width: 768px) {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 2rem;
+  }
 }

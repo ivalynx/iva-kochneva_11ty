@@ -6,9 +6,16 @@
   font-family: inherit;
 
   &__details {
+    margin-bottom: 0;
+
     &[open] {
       .lang-switcher__arrow {
         transform: rotate(-180deg);
+      }
+
+      .lang-switcher__summary {
+        border-color: var(--accent-primary);
+        color: var(--accent-primary);
       }
     }
   }
@@ -17,20 +24,24 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 6px 12px;
+    height: 36px;
+    padding: 0 12px;
     list-style: none;
     cursor: pointer;
     font-size: 14px;
     font-weight: 600;
-    color: v.$primaryText;
-    background: v.$background;
-    border: 1px solid v.$border-color;
+    color: var(--text-primary);
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
     border-radius: 6px;
-    transition: background v.$transition-speed ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     user-select: none;
 
-    &:hover {
-      background: v.$backgroundHover;
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
     }
 
     &::-webkit-details-marker {
@@ -41,7 +52,7 @@
   &__arrow {
     font-size: 2em;
     line-height: 0.5;
-    transition: transform v.$transition-speed ease;
+    transition: transform 0.2s ease;
     display: inline-block;
     margin-left: -0.3em;
     margin-right: -0.3em;
@@ -51,19 +62,22 @@
     position: absolute;
     top: calc(100% + 6px);
     right: 0;
-    min-width: 70px;
+    min-width: 72px;
     margin: 0;
     padding: 4px;
     list-style: none;
-    background: #fff;
-    border: 1px solid v.$border-color;
+    background-color: var(--surface-card);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--border-strong);
     border-radius: 6px;
-    box-shadow: v.$shadow;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
     z-index: 100;
     animation: langFadeIn 0.2s ease-out;
   }
 
   &__item {
+    margin-bottom: 0;
+
     &:not(:last-child) {
       margin-bottom: 2px;
     }
@@ -73,14 +87,16 @@
     display: block;
     padding: 8px 12px;
     text-decoration: none;
-    color: v.$primaryText;
-    font-size: 14px;
+    color: var(--text-primary);
+    font-size: 1em;
+    font-weight: 500;
     border-radius: 4px;
-    transition: all v.$transition-speed;
+    transition: background-color 0.2s ease, color 0.2s ease;
 
-    &:hover {
-      background: v.$backgroundHover;
-      color: #000;
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-soft);
+      color: var(--accent-primary);
     }
   }
 }

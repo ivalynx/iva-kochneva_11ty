@@ -14,7 +14,9 @@
   display: list-item;
   font-family: v.$titleFontFamily;
   font-size: v.$fontSizeTitle3;
-  list-style: circle inside none;
+  font-weight: 600;
+  color: var(--accent-primary);
+  list-style: square inside none;
   &:first-child {
     margin-top: 0;
   }
@@ -22,6 +24,7 @@
 .list-define__defines {
   margin-left: 1.75em;
   @extend %list-define__item;
+  color: var(--text-primary);
   &:last-of-type {
     margin-bottom: 0;
   }
