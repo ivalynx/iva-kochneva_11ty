@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+      (function () {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      })();
+    </script>
     <link rel="stylesheet" href="{{ common.custom_global_css }}">
     {% if custom_css %}
     <link rel="stylesheet" href="{{ custom_css }}">
@@ -29,10 +37,20 @@
     <link rel="manifest" href="{% if lang == 'bg' %}/manifest.webmanifest{% else %}/{{ lang }}/manifest.webmanifest{% endif %}">
 
 </head>
-<body>
+
+{% set section_class = "page-default" %}
+{% if "/websites" in page.url %}
+  {% set section_class = "page-websites" %}
+{% elseif "/embroidery" in page.url %}
+  {% set section_class = "page-embroidery" %}
+{% elseif "/art" in page.url %}
+  {% set section_class = "page-art" %}
+{% endif %}
+
+<body class="{{ section_class }}">
     {% include "header.njk" %}
 
-    <main class="container container_main">
+    <main class="container">
         {{ content | safe }}
     </main>
 
