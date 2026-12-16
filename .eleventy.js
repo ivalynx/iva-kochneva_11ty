@@ -1,9 +1,20 @@
 import { EleventyI18nPlugin } from "@11ty/eleventy";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
-import fs from "node:fs"; // Правильный импорт для файловой системы в ESM
+import fs from "node:fs";
 
 export default function(eleventyConfig) {
+
+  let mdParser;
+  eleventyConfig.amendLibrary("md", (mdLib) => {
+    mdParser = mdLib;
+  });
+
+  eleventyConfig.addFilter("markdown", (content) => {
+    if (!content) return "";
+    return mdParser ? mdParser.render(String(content)) : String(content);
+  });
+  
   eleventyConfig.addPlugin(EleventyI18nPlugin, {
     defaultLanguage: "bg", // Основной язык (в корне)
     errorMode: "allow-fallback",
