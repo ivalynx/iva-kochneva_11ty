@@ -6,5 +6,7 @@
   "by_email": "По имейл",
   "by_telegram": "По Telegram",
   "by_phone": "По телефон",
-  "more": "Детайли"
+  "more": "Детайли",
+  "theme_toggle_to_dark": "Превключи към тъмна тема",
+  "theme_toggle_to_light": "Превключи към светла тема"
 }

@@ -1,0 +1,12 @@
+{
+  "lang": "ru",
+  "layout": "base.njk",
+  "logotype_description": "Лого, изображающее морду европейской рыси",
+  "you_can_contact_me": "Можете связаться со мной",
+  "by_email": "По е-мейлу",
+  "by_telegram": "По Telegram",
+  "by_phone": "По телефону",
+  "more": "Подробнее",
+  "theme_toggle_to_dark": "Превключи към тъмна тема",
+  "theme_toggle_to_light": "Превключи към светла тема"
+}

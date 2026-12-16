@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "layout": "base.njk",
+  "logotype_description": "Logo representing the face of a European lynx",
+  "you_can_contact_me": "You can contact me",
+  "by_email": "By email",
+  "by_telegram": "By Telegram",
+  "by_phone": "By phone",
+  "more": "More",
+  "theme_toggle_to_dark": "Switch to dark theme",
+  "theme_toggle_to_light": "Switch to light theme"
+}
