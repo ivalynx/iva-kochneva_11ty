@@ -26,3 +26,21 @@
     margin-bottom: 0;
   }
 }
+
+.list-define__defines ul,
+.project__description ul,
+.page-body ul {
+  margin-left: 1.25em;
+  list-style: circle outside none;
+
+  & > li {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+.list-define__defines ol,
+.project__description ol,
+.page-body ol {
+  margin-top: 0.5em;
+}
