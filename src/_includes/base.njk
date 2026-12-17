@@ -38,11 +38,12 @@
 </head>
 
 {% set section_class = "page-default" %}
-{% if "/websites" in page.url %}
+{% set current_url = page.url or "" %}
+{% if "/websites" in current_url %}
   {% set section_class = "page-websites" %}
-{% elseif "/embroidery" in page.url %}
+{% elseif "/embroidery" in current_url %}
   {% set section_class = "page-embroidery" %}
-{% elseif "/art" in page.url %}
+{% elseif "/art" in current_url %}
   {% set section_class = "page-art" %}
 {% endif %}
 
