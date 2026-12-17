@@ -1,0 +1,66 @@
+@use '../variables' as v;
+@use '../mixin' as m;
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+
+  @include m.for-size(laptop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.gallery__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project__gallery .gallery__item:first-child {
+  @include m.for-size(laptop) {
+    grid-column: 1 / -1;
+  }
+}
+
+.gallery__image {
+  margin-bottom: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+  }
+}
+
+#portfolio .gallery__image img,
+.art-projects .gallery__image img,
+.art-group-projects .gallery__image img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.gallery__title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0;
+  font-family: v.$titleFontFamily;
+  font-weight: 500;
+}
+
+.gallery__caption {
+  margin-bottom: 0;
+  font-size: v.$fontSizeSmall;
+  color: var(--text-secondary);
+}
+
+.gallery__caption-title {
+  color: var(--text-primary);
+  font-weight: 500;
+}
