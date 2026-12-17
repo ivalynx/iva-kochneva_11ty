@@ -2,7 +2,6 @@
 lang: ru
 translationKey: "project-mysite"
 order: 5
-tags": ["website_project"]
 title: "iva-kochneva.eu"
 project_title: "iva-kochneva.eu"
 details_list:
@@ -17,7 +16,7 @@ details_list:
          - удобства работы;
          - демонстрации навыков;
          - экономии на хостинге.
-      3. Сделала сайт на связке HTML+SaSS+webpack с использованием БЭМ-метолодогии.
+      3. Сделала сайт на связке HTML+SaSS+webpack с использованием БЭМ-методологии.
       4. Самостоятельно настроила сборку webpack с оптимизацией графики.
       5. Выложила проект на [GitHub](https://github.com/ivalynx/iva-kochneva).
       6. Семантическая вёрстка: в том числе использование тега details для пояснений.

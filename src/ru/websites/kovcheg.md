@@ -2,7 +2,6 @@
 lang: ru
 translationKey: "project-kovcheg"
 order: 3
-tags": ["website_project"]
 title: "Макет для Ковчега"
 project_title: "Макет для Ковчега"
 details_list:

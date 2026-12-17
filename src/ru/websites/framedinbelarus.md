@@ -2,7 +2,6 @@
 lang: ru
 translationKey: "project-framedinbelarus"
 order: 6
-tags": ["website_project"]
 title: "framedinbelarus.net"
 project_title: "framedinbelarus.net"
 details_list:

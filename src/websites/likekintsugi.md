@@ -1,20 +1,25 @@
 ---
-layout: pages/project.njk
-lang: ru
+lang: bg
 translationKey: "project-likekintsugi"
+order: 4
 title: "likekintsugi.com"
 project_title: "likekintsugi.com"
 details_list:
-  - term: "Год"
+  - term: "Година"
     definition: "2023"
   - term: "Задача"
-    definition: "Внести правки на сайт, привести его в порядок."
-  - term: "Этапы работы"
-    definition: "<ol class='list numbered-list'><li>При аудите сайта на <a href='https://domnaraduge.wixsite.com/website' target='_blank' rel='nofollow noopener noreferrer'>платформе Wix.com</a> обнаружила, что отсупы на сайте разной ширины, не соблюдается дизайнерская сетка. Заказчица сказала, что рассматривала также возможность ведения сайта на платформе WordPress, но у неё нет возможности следить за его обновлениями и безопасностью, поэтому я предложила перенести сайт на платформу <a href='https://kintsugi-8425bc.webflow.io/' target='_blank' rel='nofollow noopener noreferrer'>WebFlow</a>.</li><li>При переносе сайта добавила мобильную адаптацию для трёх экранов.</li><li>Для называния классов CSS использовала методологию БЭМ.</li><li>Внесла несколько правок по желанию заказчицы и реализовала семантическую вёрстку.</li></ol>"
+    definition: "Нанасяне на корекции и подреждане на структурата и вёрстката на сайта."
+  - term: "Етапи на работа"
+    definition: |
+      1. При одит на сайта на [платформата Wix.com](https://domnaraduge.wixsite.com/website) установих неравни отстъпи и нарушена дизайнерска мрежа. Клиентката обмисляше WordPress, но нямаше възможност да следи актуализациите и сигурността, затова предложих пренасяне на сайта в [Webflow](https://kintsugi-8425bc.webflow.io/).
+      2. При пренасянето добавих мобилна адаптация за три размера екрани.
+      3. За именуване на CSS класовете използвах методологията БЕМ.
+      4. Нанесох корекции по желание на клиентката и реализирах семантична вёрстка.
 result_url: "https://www.likekintsugi.com/"
-result_label: "Открыть сайт likekintsugi.com"
+result_label: "Отвори сайта likekintsugi.com"
 gallery:
   - image: "/assets/img/projects/likekintsugi/1.png"
+    alt_text: "Първи екран на сайта likekintsugi.com"
     caption_title: ""
     caption_text: ""
 ---

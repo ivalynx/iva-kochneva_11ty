@@ -2,7 +2,6 @@
 lang: ru
 translationKey: "project-drweb"
 order: 8
-tags": ["website_project"]
 title: "Работа в компании Доктор Веб"
 project_title: "Работа в компании Доктор Веб"
 details_list:
