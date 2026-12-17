@@ -1,4 +1,7 @@
 {
+  "lang": "ru",
   "layout": "pages/project.njk",
-  "tags": ["website_project"]
+  "tags": [
+    "website_project"
+  ]
 }
