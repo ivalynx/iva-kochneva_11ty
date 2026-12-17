@@ -1,0 +1,83 @@
+---
+layout: base.njk
+---
+
+<article class="section art-statement" id="statement">
+  <h1 class="title title_2">{{ statement_title or page_title or title }}</h1>
+  <div class="art-statement__body">
+    {{ content | safe }}
+  </div>
+</article>
+
+{% if bio_text %}
+<section class="section art-bio" id="bio">
+  <h2 class="title title_2">{{ bio_title }}</h2>
+  <div class="art-bio__body">
+    {{ bio_text | markdown | safe }}
+  </div>
+</section>
+{% endif %}
+
+{% set solo_projects = collections.art_project | by_lang(lang) %}
+<section class="section art-projects" id="art-projects">
+  <h2 class="title title_2">{{ projects_title }}</h2>
+  {% if solo_projects.length %}
+    <dl class="gallery">
+      {% for project in solo_projects %}
+        {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+        {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
+        <div class="gallery__item">
+          {% if cover_image %}
+            <dt class="gallery__image">
+              <picture>
+                <img src="{{ cover_image }}" alt="{{ cover_alt }}">
+              </picture>
+            </dt>
+          {% endif %}
+          <dd class="gallery__title">
+            {{ project.data.project_title or project.data.title }}
+            <a href="{{ project.url }}">{{ more }}</a>
+          </dd>
+        </div>
+      {% endfor %}
+    </dl>
+  {% endif %}
+</section>
+
+{% set group_projects = collections.art_group_project | by_lang(lang) %}
+{% if group_projects.length %}
+<section class="section art-group-projects" id="group-projects">
+  <h2 class="title title_2">{{ group_projects_title }}</h2>
+  <dl class="gallery">
+    {% for project in group_projects %}
+      {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+      {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
+      <div class="gallery__item">
+        {% if cover_image %}
+          <dt class="gallery__image">
+            <picture>
+              <img src="{{ cover_image }}" alt="{{ cover_alt }}">
+            </picture>
+          </dt>
+        {% endif %}
+        <dd class="gallery__title">
+          {{ project.data.project_title or project.data.title }}
+          <a href="{{ project.url }}">{{ more }}</a>
+        </dd>
+      </div>
+    {% endfor %}
+  </dl>
+</section>
+{% endif %}
+
+{% if exhibitions %}
+<section class="section art-exhibitions" id="exhibitions">
+  <h2 class="title title_2">{{ exhibitions_title }}</h2>
+  <dl class="list-define">
+    {% for item in exhibitions %}
+      <dt class="list-define__term">{{ item.year }} — {{ item.title }}</dt>
+      <dd class="list-define__defines">{{ item.details | markdown | safe }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endif %}
