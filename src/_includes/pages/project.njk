@@ -4,7 +4,7 @@ layout: base.njk
 
 {% set project_name = project_title or title %}
 
-<article class="container__item section project">
+<article class="section project">
   <h1 class="title title_2">{{ project_name }}</h1>
 
   {% if details_list %}
@@ -44,7 +44,7 @@ layout: base.njk
         {% elseif item.caption_text %}
           {% set alt_text = project_name + ": " + item.caption_text %}
         {% elseif gallery.length > 1 %}
-          {% set alt_text = project_name + " — изображение " + loop.index %}
+          {% set alt_text = project_name + " — " + loop.index %}
         {% else %}
           {% set alt_text = project_name %}
         {% endif %}
