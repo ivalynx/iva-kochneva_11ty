@@ -29,5 +29,11 @@
     </section>
 
 <footer class="container">
-    <p class="section">© 2023 — 2026 {{ my_name }} / IvaLynx </p>
+    <div class="section footer">
+      <p class="footer__copy">© 2023 — 2026 {{ my_name }} / IvaLynx</p>
+      <nav class="footer__nav" aria-label="{{ privacy_policy_text }}">
+        <a href="{{ privacy_policy_link }}" class="footer__link">{{ privacy_policy_text }}</a>
+        <button type="button" class="footer__cookie-btn" data-open-cookie-settings>{{ cookie_settings_label }}</button>
+      </nav>
+    </div>
 </footer>

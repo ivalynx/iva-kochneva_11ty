@@ -1,0 +1,37 @@
+@use '../variables' as v;
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer__copy {
+  margin-bottom: 0;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.footer__cookie-btn {
+  padding: 0;
+  font: inherit;
+  color: var(--accent-primary);
+  background: transparent;
+  border: none;
+  border-bottom: 1px dashed currentColor;
+  cursor: pointer;
+  transition: color 150ms ease-in-out;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--accent-secondary);
+    border-bottom-color: transparent;
+  }
+}
