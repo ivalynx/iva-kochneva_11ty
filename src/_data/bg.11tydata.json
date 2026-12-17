@@ -7,6 +7,21 @@
   "by_telegram": "По Telegram",
   "by_phone": "По телефон",
   "more": "Детайли",
+  "view_project_label": "Виж проекта",
   "theme_toggle_to_dark": "Превключи към тъмна тема",
-  "theme_toggle_to_light": "Превключи към светла тема"
+  "theme_toggle_to_light": "Превключи към светла тема",
+  "privacy_policy_text": "Политика за поверителност",
+  "privacy_policy_link": "/privacy/",
+  "cookie_settings_label": "Настройки за бисквитки",
+  "cookie_title": "Използване на бисквитки и локални данни",
+  "cookie_desc": "Този сайт запазва локално избора ви на тема и настройки за поверителност. С ваше съгласие използваме и Google Analytics за обобщена статистика на посещенията.",
+  "cookie_essential_title": "Необходими (винаги активни)",
+  "cookie_essential_desc": "Съхраняват избраната цветова тема и вашия избор за поверителност в localStorage.",
+  "cookie_analytics_title": "Аналитични (Google Analytics)",
+  "cookie_analytics_desc": "Помагат да разбера кои страници са най-полезни. Статистиката се събира само ако поставите отметка.",
+  "cookie_accept_all": "Приемам всички",
+  "cookie_save_selection": "Запази избора",
+  "cookie_reject_optional": "Само необходимите",
+  "cookie_policy_link_text": "Повече в Политиката за поверителност",
+  "ga_measurement_id": "G-54H8H232LV"
 }

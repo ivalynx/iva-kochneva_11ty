@@ -1,4 +1,5 @@
 @use 'components/header';
+@use 'components/footer';
 
 @use 'components/logotype';
 @use 'components/theme-toggle';
@@ -8,10 +9,14 @@
 @use 'components/burger-button';
 @use 'components/burger-menu';
 @use 'components/about-me';
+@use 'components/home';
+@use 'components/art';
+@use 'components/gallery';
 @use 'components/contacts';
 @use 'components/contacts-item';
 @use 'components/textWithImageOnBackground';
 @use 'components/bgLinenTransparent';
+@use 'components/cookie-consent';
 
 @use 'components/visually-hidden';
 @use 'components/title';

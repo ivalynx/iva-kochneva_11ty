@@ -1,0 +1,173 @@
+<aside
+  class="cookie-consent"
+  id="cookie-consent"
+  role="dialog"
+  aria-labelledby="cookie-consent-title"
+  aria-describedby="cookie-consent-desc"
+  hidden
+>
+  <div class="cookie-consent__box">
+    <h2 class="title title_3 cookie-consent__title" id="cookie-consent-title">{{ cookie_title }}</h2>
+    <p class="cookie-consent__desc" id="cookie-consent-desc">
+      {{ cookie_desc }}
+      <a href="{{ privacy_policy_link }}" class="cookie-consent__policy-link">{{ cookie_policy_link_text }}</a>.
+    </p>
+
+    <form class="cookie-consent__form" id="cookie-consent-form">
+      <fieldset class="cookie-consent__options">
+        <legend class="visually-hidden">{{ cookie_title }}</legend>
+
+        <label class="cookie-consent__option cookie-consent__option_disabled">
+          <input type="checkbox" name="essential" checked disabled class="cookie-consent__checkbox">
+          <span class="cookie-consent__option-body">
+            <strong class="cookie-consent__option-title">{{ cookie_essential_title }}</strong>
+            <span class="cookie-consent__option-desc">{{ cookie_essential_desc }}</span>
+          </span>
+        </label>
+
+        <label class="cookie-consent__option">
+          <input type="checkbox" name="analytics" id="cookie-consent-analytics" class="cookie-consent__checkbox">
+          <span class="cookie-consent__option-body">
+            <strong class="cookie-consent__option-title">{{ cookie_analytics_title }}</strong>
+            <span class="cookie-consent__option-desc">{{ cookie_analytics_desc }}</span>
+          </span>
+        </label>
+      </fieldset>
+
+      <div class="cookie-consent__actions">
+        <button type="button" class="cookie-consent__btn cookie-consent__btn_primary" id="cookie-accept-all">
+          {{ cookie_accept_all }}
+        </button>
+        <button type="submit" class="cookie-consent__btn cookie-consent__btn_secondary">
+          {{ cookie_save_selection }}
+        </button>
+        <button type="button" class="cookie-consent__btn cookie-consent__btn_ghost" id="cookie-reject-optional">
+          {{ cookie_reject_optional }}
+        </button>
+      </div>
+    </form>
+  </div>
+</aside>
+
+<script>
+  (function () {
+    var STORAGE_KEY = 'cookie_consent';
+    var CONSENT_VERSION = 1;
+    var GA_ID = '{{ ga_measurement_id }}';
+    var banner = document.getElementById('cookie-consent');
+    var form = document.getElementById('cookie-consent-form');
+    var analyticsCheckbox = document.getElementById('cookie-consent-analytics');
+    var acceptAllBtn = document.getElementById('cookie-accept-all');
+    var rejectBtn = document.getElementById('cookie-reject-optional');
+    var openTriggers = document.querySelectorAll('[data-open-cookie-settings]');
+
+    if (!banner || !form || !analyticsCheckbox) return;
+
+    function readConsent() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        var parsed = JSON.parse(raw);
+        if (parsed && parsed.version === CONSENT_VERSION) return parsed;
+      } catch (e) {}
+      return null;
+    }
+
+    function loadGoogleAnalytics() {
+      if (!GA_ID || window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      window.gtag = window.gtag || gtag;
+
+      gtag('consent', 'default', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+      document.head.appendChild(script);
+
+      gtag('js', new Date());
+      gtag('config', GA_ID, { anonymize_ip: true });
+    }
+
+    function disableGoogleAnalytics() {
+      if (GA_ID) {
+        window['ga-disable-' + GA_ID] = true;
+      }
+      if (typeof window.gtag === 'function') {
+        window.gtag('consent', 'update', {
+          analytics_storage: 'denied'
+        });
+      }
+    }
+
+    function applyConsent(consent) {
+      if (consent && consent.analytics === true) {
+        if (GA_ID) {
+          window['ga-disable-' + GA_ID] = false;
+        }
+        loadGoogleAnalytics();
+      } else {
+        disableGoogleAnalytics();
+      }
+    }
+
+    function saveConsent(analyticsEnabled) {
+      var payload = {
+        version: CONSENT_VERSION,
+        essential: true,
+        analytics: Boolean(analyticsEnabled),
+        timestamp: new Date().toISOString()
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch (e) {}
+      applyConsent(payload);
+      banner.hidden = true;
+    }
+
+    function openBanner(currentConsent) {
+      analyticsCheckbox.checked = Boolean(currentConsent && currentConsent.analytics);
+      banner.hidden = false;
+      analyticsCheckbox.focus();
+    }
+
+    var existing = readConsent();
+    if (existing) {
+      applyConsent(existing);
+    } else {
+      openBanner(null);
+    }
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      saveConsent(analyticsCheckbox.checked);
+    });
+
+    if (acceptAllBtn) {
+      acceptAllBtn.addEventListener('click', function () {
+        analyticsCheckbox.checked = true;
+        saveConsent(true);
+      });
+    }
+
+    if (rejectBtn) {
+      rejectBtn.addEventListener('click', function () {
+        analyticsCheckbox.checked = false;
+        saveConsent(false);
+      });
+    }
+
+    openTriggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        openBanner(readConsent());
+      });
+    });
+  })();
+</script>

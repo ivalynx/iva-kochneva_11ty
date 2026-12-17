@@ -7,6 +7,21 @@
   "by_telegram": "По Telegram",
   "by_phone": "По телефону",
   "more": "Подробнее",
+  "view_project_label": "Смотреть проект",
   "theme_toggle_to_dark": "Переключить на тёмную тему",
-  "theme_toggle_to_light": "Переключить на светлую тему"
+  "theme_toggle_to_light": "Переключить на светлую тему",
+  "privacy_policy_text": "Политика конфиденциальности",
+  "privacy_policy_link": "/ru/privacy/",
+  "cookie_settings_label": "Настройки cookie",
+  "cookie_title": "Использование cookie и локальных данных",
+  "cookie_desc": "Сайт сохраняет в браузере выбранную вами тему оформления и настройки согласия. С вашего разрешения также подключается Google Analytics для обезличенной статистики посещений.",
+  "cookie_essential_title": "Необходимые (всегда активны)",
+  "cookie_essential_desc": "Хранят выбранную тему оформления и ваши настройки конфиденциальности в localStorage.",
+  "cookie_analytics_title": "Аналитические (Google Analytics)",
+  "cookie_analytics_desc": "Помогают понять, какие разделы и проекты наиболее интересны. Скрипт аналитики запускается только при включённом флажке.",
+  "cookie_accept_all": "Принять все",
+  "cookie_save_selection": "Сохранить выбор",
+  "cookie_reject_optional": "Только необходимые",
+  "cookie_policy_link_text": "Подробнее в Политике конфиденциальности",
+  "ga_measurement_id": "G-54H8H232LV"
 }

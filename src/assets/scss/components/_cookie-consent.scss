@@ -1,0 +1,138 @@
+@use '../variables' as v;
+@use '../mixin' as m;
+
+.cookie-consent {
+  position: fixed;
+  inset-inline: 1rem;
+  bottom: 1rem;
+  z-index: 200;
+  max-width: calc(v.$laptop - 17px);
+  margin: 0 auto;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.cookie-consent__box {
+  padding: 1.25rem 1.5rem;
+  background-color: var(--bg-linen);
+  background-image: linear-gradient(var(--surface-main), var(--surface-main));
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+}
+
+.cookie-consent__title {
+  margin-bottom: 0.4em;
+  font-weight: 500;
+}
+
+.cookie-consent__desc {
+  margin-bottom: 0.9em;
+  font-size: 0.9em;
+  color: var(--text-secondary);
+}
+
+.cookie-consent__options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+
+  @include m.for-size(laptop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cookie-consent__option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.65rem 0.85rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  cursor: pointer;
+
+  &_disabled {
+    opacity: 0.85;
+    cursor: default;
+  }
+}
+
+.cookie-consent__checkbox {
+  margin-top: 0.25em;
+  width: 1.1em;
+  height: 1.1em;
+  flex-shrink: 0;
+  accent-color: var(--accent-primary);
+}
+
+.cookie-consent__option-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.cookie-consent__option-title {
+  font-size: 0.9em;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cookie-consent__option-desc {
+  font-size: 0.82em;
+  color: var(--text-secondary);
+}
+
+.cookie-consent__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.cookie-consent__btn {
+  padding: 0.5rem 1rem;
+  font-family: inherit;
+  font-size: 0.9em;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid var(--accent-primary);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  &_primary {
+    background-color: var(--accent-primary);
+    color: var(--bg-linen);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-secondary);
+      border-color: var(--accent-secondary);
+    }
+  }
+
+  &_secondary {
+    background-color: var(--surface-card);
+    color: var(--accent-primary);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-soft);
+    }
+  }
+
+  &_ghost {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border-color: var(--border-strong);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--text-primary);
+      border-color: var(--text-primary);
+    }
+  }
+}
