@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "art-she-outlander-1"
-order: 1
 title: "She-Outlander I (Pizhelika)"
 project_title: "She-Outlander I (Pizhelika)"
 details_list:
@@ -16,8 +15,7 @@ details_list:
       - Reclaimed secondhand textiles (Central Asian ikat-printed viscose, Indian paisley-printed viscose, blended polyester/viscose shawl, coarse grey linen, corrugated purple viscose threads).
       - Hand and mechanized embroidery: preparatory drawn-thread grid stitching, raw-edge fraying, freehand tambour stitching, mechanized embroidery, and machine zigzag.
 gallery:
-  - image: "/assets/img/projects/she-outlander-1/1.png"
-    alt_text: "Front textile panel of She-Outlander I (Pizhelika) featuring an ikat-printed face, purple crocheted hair fringe, and a drawn-thread grid on coarse grey linen"
+  - alt_text: "Front textile panel of She-Outlander I (Pizhelika) featuring an ikat-printed face, purple crocheted hair fringe, and a drawn-thread grid on coarse grey linen"
     caption_title: "Front view"
     caption_text: "Front textile panel with ikat face, purple crocheted hair fringe, and drawn-thread grid"
 ---

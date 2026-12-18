@@ -1,7 +1,6 @@
 ---
 lang: ru
 translationKey: "project-uchase"
-order: 2
 title: "Уча.се"
 project_title: "Уча.се"
 details_list:
@@ -17,11 +16,9 @@ details_list:
         1. фоновый цвет шапки (header);
         2. фоновый цвет и цвет текста кнопок переключения разделов команды;
         3. цвет основного текста в подвале (footer) сайта.
-result_url: "https://www.figma.com/design/eF2Bb6qdw0t8F3sO5X875F/Ucha.se?node-id=2001-42&t=ZXPr0uPqxvhaUCdD-1"
 result_label: "Открыть макет в Figma"
 gallery:
-  - image: "/assets/img/projects/uchase/1.png"
-    alt_text: "Макет редизайна страницы команды сайта Уча.се в Figma"
+  - alt_text: "Макет редизайна страницы команды сайта Уча.се в Figma"
     caption_title: ""
     caption_text: ""
 ---

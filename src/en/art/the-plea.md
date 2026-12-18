@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "art-the-plea"
-order: 4
 title: "The Plea (Supplication)"
 project_title: "The Plea (Supplication)"
 details_list:
@@ -16,16 +15,13 @@ details_list:
       - Beige blend linen/cotton shirt, cotton embroidery threads; freehand-embroidered inscription (originally paper annotation).
       - Traditional Russian needlework techniques: colored drawn-thread wrapping (*tsvetnaya perevit*) for the rainbow grid background and Olonets drawn-thread embroidery over a drawn contour (*olonetskaya strochka po pismu*) for the reserved figures.
 gallery:
-  - image: "/assets/img/projects/the-plea/1.png"
-    alt_text: "Full back view of The Plea linen shirt on a mannequin at Radio Varna in May 2026, showing the rainbow openwork panel"
+  - alt_text: "Full back view of The Plea linen shirt on a mannequin at Radio Varna in May 2026, showing the rainbow openwork panel"
     caption_title: "Exhibition view (May 2026)"
     caption_text: "Full back view of the shirt on a mannequin, documented at Radio Varna in May 2026"
-  - image: "/assets/img/projects/the-plea/2.png"
-    alt_text: "Close-up detail of the rainbow openwork grid in tsvetnaya perevit and reserved figures in Olonetskaya strochka po pismu"
+  - alt_text: "Close-up detail of the rainbow openwork grid in tsvetnaya perevit and reserved figures in Olonetskaya strochka po pismu"
     caption_title: "Detail of the rainbow openwork grid"
     caption_text: "Close-up of the colored drawn-thread grid and reserved central figure"
-  - image: "/assets/img/projects/the-plea/3.png"
-    alt_text: "2024 installation view of The Plea shirt on a hanger with a handwritten Bulgarian note reading 'ТОВА БРОДЕРИЯ В Русия е екстремизъм'"
+  - alt_text: "2024 installation view of The Plea shirt on a hanger with a handwritten Bulgarian note reading 'ТОВА БРОДЕРИЯ В Русия е екстремизъм'"
     caption_title: "Installation view with annotation (2024)"
     caption_text: "2024 installation view with the Bulgarian explanatory note"
 ---

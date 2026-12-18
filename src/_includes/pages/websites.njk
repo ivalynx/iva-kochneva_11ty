@@ -72,14 +72,15 @@ layout: base.njk
 </article>
 {% endif %}
 
-{% set projects = collections.website_project | by_lang(lang) %}
+{% set projects = collections.website_project | by_lang(lang) | sort_by_date_desc(projectsMedia) %}
 
 <article class="section" id="portfolio">
   <h2 class="title title_2">{{ portfolio_title }}</h2>
   <dl class="gallery">
     {% if projects.length %}
       {% for project in projects %}
-        {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+        {% set media = projectsMedia[project.data.translationKey] if (projectsMedia and project.data.translationKey) else null %}
+        {% set cover_image = project.data.preview_image or (media.images[0] if (media and media.images and media.images.length) else (project.data.gallery[0].image if project.data.gallery)) %}
         {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
 
         <div class="gallery__item">
@@ -100,7 +101,6 @@ layout: base.njk
       {% for entry in portfolio %}
         <div class="gallery__item">
           <dt class="gallery__image">
-            {# <picture><img src="{{ entry.image }}" alt="{{ entry.alt_text or entry.title }}"></picture> #}
           </dt>
           <dd class="gallery__title">
             {{ entry.title }}

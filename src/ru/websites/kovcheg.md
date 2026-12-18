@@ -1,7 +1,6 @@
 ---
 lang: ru
 translationKey: "project-kovcheg"
-order: 3
 title: "Макет для Ковчега"
 project_title: "Макет для Ковчега"
 details_list:
@@ -17,11 +16,9 @@ details_list:
       4. С помощью [AI-инструмента](https://fontjoy.com/) подобрала шрифтовую пару для заголовков.
       5. Для акцента на заголовке первой страницы подобрала иллюстрацию, отсылающую к причине возникновения проекта Ковчег.
       6. Разработала множество компонентов с различными состояниями, на основе которых программисты Ковчега смогут собирать второстепенные страницы.
-result_url: "https://www.figma.com/file/tpbuY2IuMdC0ycuMyuOBN4/%D0%9A%D0%BE%D0%B2%D1%87%D0%B5%D0%B3?type=design&node-id=159%3A2278&mode=design&t=kVhaSzDEsBW9uKLk-1"
 result_label: "Открыть макет в Figma"
 gallery:
-  - image: "/assets/img/projects/kovcheg/1.png"
-    alt_text: "Первый экран редизайна сайта Ковчег"
+  - alt_text: "Первый экран редизайна сайта Ковчег"
     caption_title: ""
     caption_text: ""
 ---

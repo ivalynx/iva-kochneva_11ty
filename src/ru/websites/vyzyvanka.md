@@ -1,7 +1,6 @@
 ---
 lang: ru
 translationKey: "project-vyzyvanka"
-order: 7
 title: "www.vyzyvanka.com"
 project_title: "www.vyzyvanka.com"
 details_list:
@@ -15,11 +14,9 @@ details_list:
       2. Реорганизовала меню, сделав его универсальным для всех страниц.
       3. Сделала страницу Галерея, чтоб в дальнейшем было проще изменить контент главной страницы.
       4. Навела порядок на странице Выставки, облегчив будущую работу по добавлению информации, и добавила новые выставки в список.
-result_url: "https://www.vyzyvanka.com/"
 result_label: "Открыть сайт www.vyzyvanka.com"
 gallery:
-  - image: "/assets/img/projects/vyzyvanka/1.png"
-    alt_text: "Первый экран сайта www.vyzyvanka.com"
+  - alt_text: "Первый экран сайта www.vyzyvanka.com"
     caption_title: ""
     caption_text: ""
 ---

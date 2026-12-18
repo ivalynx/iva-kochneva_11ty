@@ -1,7 +1,6 @@
 ---
 lang: ru
 translationKey: "project-framedinbelarus"
-order: 6
 title: "framedinbelarus.net"
 project_title: "framedinbelarus.net"
 details_list:
@@ -20,11 +19,9 @@ details_list:
       3. Программист предложил делать сайт на Vue.js + nuxt с использованием SaSS, создал сборку на webpack и передал её мне.
       4. Проверила перенос готовой вёрстки, внесла правки.
       5. Поэтапно сверстала остальные публичные страницы и страницы внутреннего конструктора, оставляя комментарии к коду на JavaScript.
-result_url: "https://framedinbelarus.net/"
 result_label: "Открыть сайт framedinbelarus.net"
 gallery:
-  - image: "/assets/img/projects/framedinbelarus/1.png"
-    alt_text: "Первый экран сайта социального арт-проекта framedinbelarus.net"
+  - alt_text: "Первый экран сайта социального арт-проекта framedinbelarus.net"
     caption_title: ""
     caption_text: ""
 ---

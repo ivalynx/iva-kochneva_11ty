@@ -2,7 +2,6 @@
 lang: bg
 translationKey: "art-group-teapots"
 tags: ["art_group_project"]
-order: 1
 title: "Бродирани чайници за «Социалната чайна»"
 project_title: "Бродирани чайници за «Социалната чайна»"
 details_list:
@@ -12,7 +11,6 @@ details_list:
     definition: "Варна, България"
   - term: "Роля"
     definition: "Художествено ръководство, дизайн на силуета и изследване на регионалните орнаменти"
-result_url: "https://youtu.be/b3ZnzdvTVmc"
 result_label: "Видео от връчването (авторка: Ирина Стеценко, гр. Измаил)"
 ---
 

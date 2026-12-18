@@ -18,13 +18,14 @@ layout: base.njk
 </section>
 {% endif %}
 
-{% set solo_projects = collections.art_project | by_lang(lang) %}
+{% set solo_projects = collections.art_project | by_lang(lang) | sort_by_date_desc(projectsMedia) %}
 <section class="section art-projects" id="art-projects">
   <h2 class="title title_2">{{ projects_title }}</h2>
   {% if solo_projects.length %}
     <dl class="gallery">
       {% for project in solo_projects %}
-        {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+        {% set media = projectsMedia[project.data.translationKey] if (projectsMedia and project.data.translationKey) else null %}
+        {% set cover_image = project.data.preview_image or (media.images[0] if (media and media.images and media.images.length) else (project.data.gallery[0].image if project.data.gallery)) %}
         {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
         <div class="gallery__item">
           {% if cover_image %}
@@ -44,13 +45,14 @@ layout: base.njk
   {% endif %}
 </section>
 
-{% set group_projects = collections.art_group_project | by_lang(lang) %}
+{% set group_projects = collections.art_group_project | by_lang(lang) | sort_by_date_desc(projectsMedia) %}
 {% if group_projects.length %}
 <section class="section art-group-projects" id="group-projects">
   <h2 class="title title_2">{{ group_projects_title }}</h2>
   <dl class="gallery">
     {% for project in group_projects %}
-      {% set cover_image = project.data.preview_image or (project.data.gallery[0].image if project.data.gallery) %}
+      {% set media = projectsMedia[project.data.translationKey] if (projectsMedia and project.data.translationKey) else null %}
+      {% set cover_image = project.data.preview_image or (media.images[0] if (media and media.images and media.images.length) else (project.data.gallery[0].image if project.data.gallery)) %}
       {% set cover_alt = project.data.preview_alt or (project.data.gallery[0].alt_text if project.data.gallery) or project.data.project_title or project.data.title %}
       <div class="gallery__item">
         {% if cover_image %}

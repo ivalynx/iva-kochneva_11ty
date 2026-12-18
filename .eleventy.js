@@ -53,16 +53,31 @@ export default function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets/img");
   eleventyConfig.ignores.add("src/assets/scss/");
   eleventyConfig.ignores.add("src/**/project.md");
-
+  
   eleventyConfig.addFilter("is_string", function(obj) {
     return typeof obj === 'string';
   });
 
   eleventyConfig.addFilter("by_lang", function(collection, lang) {
     if (!Array.isArray(collection)) return [];
-    return collection
-      .filter((item) => item.data.lang === lang)
-      .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999));
+    return collection.filter((item) => item.data.lang === lang);
+  });
+
+  eleventyConfig.addFilter("sort_by_date_desc", function(collection, projectsMedia) {
+    if (!Array.isArray(collection)) return [];
+    const parseDate = (value) => {
+      if (!value) return 0;
+      if (value instanceof Date) return value.getTime();
+      const m = String(value).trim().match(/^(\d{2})-(\d{2})-(\d{4})$/);
+      if (m) return new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1])).getTime();
+      const parsed = Date.parse(value);
+      return Number.isNaN(parsed) ? 0 : parsed;
+    };
+    const getDate = (item) => {
+      const key = item.data.translationKey;
+      return (projectsMedia && key && projectsMedia[key]?.date) || item.data.date;
+    };
+    return [...collection].sort((a, b) => parseDate(getDate(b)) - parseDate(getDate(a)));
   });
 
   return {

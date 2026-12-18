@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "art-patroness"
-order: 3
 title: "The Patroness (Заступни:ца)"
 project_title: "The Patroness (Заступни:ца)"
 details_list:
@@ -17,12 +16,10 @@ details_list:
     definition: |
       - Lavender linen shirt, six-color cotton embroidery threads (DMC).
       - Counted cross-stitch and backstitch based on an original reproducible embroidery chart (available in full-color and muted gray monochrome versions).
-  - image: "/assets/img/projects/patroness/1.jpg"
     alt_text: "Wearable prototype of The Patroness on a lavender linen shirt with the six-color Oranta motif stitched over the left chest"
     caption_title: "Wearable prototype"
     caption_text: "Lavender linen shirt created during the «How Are You?» residency, June 2024"
-  - image: "/assets/img/projects/patroness/2.jpg"
-    alt_text: "Close-up detail of the six-color counted cross-stitch Patroness motif"
+  - alt_text: "Close-up detail of the six-color counted cross-stitch Patroness motif"
     caption_title: "Embroidery detail"
     caption_text: "Detail of the rainbow counted-thread embroidery motif"
 ---

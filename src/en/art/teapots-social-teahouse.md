@@ -2,7 +2,6 @@
 lang: en
 translationKey: "art-group-teapots"
 tags: ["art_group_project"]
-order: 1
 title: "Embroidered Teapots for the Social Teahouse"
 project_title: "Embroidered Teapots for the Social Teahouse"
 details_list:
@@ -12,7 +11,6 @@ details_list:
     definition: "Varna, Bulgaria"
   - term: "Role"
     definition: "Artistic direction, silhouette design, and research of regional folk motifs"
-result_url: "https://youtu.be/b3ZnzdvTVmc"
 result_label: "Gifting ceremony video (recorded by Irina Stetsenko, Izmail)"
 ---
 

@@ -1,0 +1,96 @@
+{
+  "art-she-outlander-1": {
+    "date": "02-01-2026",
+    "result_url": "",
+    "images": [
+      "/assets/img/projects/she-outlander-1/1.png"
+    ]
+  },
+  "art-she-outlander-2": {
+    "date": "01-01-2026",
+    "result_url": "",
+    "images": [
+      "/assets/img/projects/she-outlander-2/1.png"
+    ]
+  },
+  "art-patroness": {
+    "date": "01-06-2024",
+    "result_url": "",
+    "images": [
+      "/assets/img/projects/patroness/1.jpg",
+      "/assets/img/projects/patroness/2.jpg"
+    ]
+  },
+  "art-the-plea": {
+    "date": "01-07-2023",
+    "result_url": "",
+    "images": [
+      "/assets/img/projects/the-plea/1.png",
+      "/assets/img/projects/the-plea/2.png",
+      "/assets/img/projects/the-plea/3.png"
+    ]
+  },
+  "art-group-teapots": {
+    "date": "01-12-2023",
+    "result_url": "https://youtu.be/b3ZnzdvTVmc",
+    "images": [
+      "/assets/img/projects/the-plea/1.jpg"
+    ]
+  },
+  "project-mysite-11ty": {
+    "date": "01-12-2026",
+    "result_url": "https://github.com/ivalynx/iva-kochneva_11ty",
+    "images": [
+      "/assets/img/projects/mysite-11ty/1.png"
+    ]
+  },
+  "project-uchase": {
+    "date": "01-01-2025",
+    "result_url": "https://www.figma.com/design/eF2Bb6qdw0t8F3sO5X875F/Ucha.se?node-id=2001-42&t=ZXPr0uPqxvhaUCdD-1",
+    "images": [
+      "/assets/img/projects/uchase/1.png"
+    ]
+  },
+  "project-kovcheg": {
+    "date": "03-01-2023",
+    "result_url": "https://www.figma.com/file/tpbuY2IuMdC0ycuMyuOBN4/%D0%9A%D0%BE%D0%B2%D1%87%D0%B5%D0%B3?type=design&node-id=159%3A2278&mode=design&t=kVhaSzDEsBW9uKLk-1",
+    "images": [
+      "/assets/img/projects/kovcheg/1.png"
+    ]
+  },
+  "project-likekintsugi": {
+    "date": "02-01-2023",
+    "result_url": "https://www.likekintsugi.com/",
+    "images": [
+      "/assets/img/projects/likekintsugi/1.png"
+    ]
+  },
+  "project-mysite": {
+    "date": "01-01-2023",
+    "result_url": "https://github.com/ivalynx/iva-kochneva",
+    "images": [
+      "/assets/img/projects/mysite/1.png"
+    ]
+  },
+  "project-framedinbelarus": {
+    "date": "02-01-2022",
+    "result_url": "https://framedinbelarus.net/",
+    "images": [
+      "/assets/img/projects/framedinbelarus/1.png"
+    ]
+  },
+  "project-vyzyvanka": {
+    "date": "01-01-2022",
+    "result_url": "https://www.vyzyvanka.com/",
+    "images": [
+      "/assets/img/projects/vyzyvanka/1.png"
+    ]
+  },
+  "project-drweb": {
+    "date": "01-01-2022",
+    "result_url": "https://www.drweb.ru/",
+    "images": [
+      "/assets/img/projects/drweb/1.png"
+    ]
+  }
+}

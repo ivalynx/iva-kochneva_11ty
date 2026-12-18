@@ -1,7 +1,6 @@
 ---
 lang: bg
 translationKey: "project-likekintsugi"
-order: 4
 title: "likekintsugi.com"
 project_title: "likekintsugi.com"
 details_list:
@@ -15,11 +14,9 @@ details_list:
       2. При пренасянето добавих мобилна адаптация за три размера екрани.
       3. За именуване на CSS класовете използвах методологията БЕМ.
       4. Нанесох корекции по желание на клиентката и реализирах семантична вёрстка.
-result_url: "https://www.likekintsugi.com/"
 result_label: "Отвори сайта likekintsugi.com"
 gallery:
-  - image: "/assets/img/projects/likekintsugi/1.png"
-    alt_text: "Първи екран на сайта likekintsugi.com"
+  - alt_text: "Първи екран на сайта likekintsugi.com"
     caption_title: ""
     caption_text: ""
 ---

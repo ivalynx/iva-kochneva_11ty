@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "project-drweb"
-order: 8
 title: "Work at Doctor Web"
 project_title: "Work at Doctor Web"
 details_list:
@@ -17,11 +16,9 @@ details_list:
       - Coded over 20 templates for regular and promotional email newsletters, including fluid responsive layouts.
       - Coordinated the development of weekly digest mailing services in 2015 and 2021.
       - Authored over 30 internal project guides in Russian and English.
-result_url: "https://www.drweb.ru/"
 result_label: "Doctor Web website"
 gallery:
-  - image: "/assets/img/projects/drweb/1.png"
-    alt_text: "First screen of the Doctor Web website"
+  - alt_text: "First screen of the Doctor Web website"
     caption_title: ""
     caption_text: ""
 ---

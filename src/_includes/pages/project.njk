@@ -3,6 +3,8 @@ layout: base.njk
 ---
 
 {% set project_name = project_title or title %}
+{% set media = projectsMedia[translationKey] if (projectsMedia and translationKey) else null %}
+{% set final_result_url = result_url or (media.result_url if media else "") %}
 
 <article class="section project">
   <h1 class="title title_2">{{ project_name }}</h1>
@@ -28,22 +30,24 @@ layout: base.njk
     </div>
   {% endif %}
 
-  {% if result_url %}
+  {% if final_result_url %}
     <p class="project__result">
-      <a href="{{ result_url }}" class="project__result-link" target="_blank" rel="nofollow noopener noreferrer">{{ result_label or view_project_label }}</a>
+      <a href="{{ final_result_url }}" class="project__result-link" target="_blank" rel="nofollow noopener noreferrer">{{ result_label or view_project_label }}</a>
     </p>
   {% endif %}
 
-  {% if gallery %}
+  {% set images_list = media.images if (media and media.images and media.images.length) else [] %}
+  {% if images_list.length %}
     <dl class="gallery project__gallery">
-      {% for item in gallery %}
-        {% if item.alt_text %}
-          {% set alt_text = item.alt_text %}
-        {% elseif item.caption_title %}
-          {% set alt_text = project_name + ": " + item.caption_title %}
-        {% elseif item.caption_text %}
-          {% set alt_text = project_name + ": " + item.caption_text %}
-        {% elseif gallery.length > 1 %}
+      {% for img_src in images_list %}
+        {% set meta = gallery[loop.index0] if (gallery and gallery[loop.index0]) else null %}
+        {% if meta and meta.alt_text %}
+          {% set alt_text = meta.alt_text %}
+        {% elseif meta and meta.caption_title %}
+          {% set alt_text = project_name + ": " + meta.caption_title %}
+        {% elseif meta and meta.caption_text %}
+          {% set alt_text = project_name + ": " + meta.caption_text %}
+        {% elseif images_list.length > 1 %}
           {% set alt_text = project_name + " — " + loop.index %}
         {% else %}
           {% set alt_text = project_name %}
@@ -53,24 +57,54 @@ layout: base.njk
           <dt class="gallery__image">
             <picture>
               <img
-                src="{{ item.image }}"
+                src="{{ img_src }}"
                 alt="{{ alt_text }}"
                 {% if loop.first %}loading="eager"{% endif %}
               >
             </picture>
           </dt>
-          {% if item.caption_title or item.caption_text %}
+          {% if meta and (meta.caption_title or meta.caption_text) %}
             <dd class="gallery__caption">
-              {% if item.caption_title and item.caption_text %}
-                <strong class="gallery__caption-title">{{ item.caption_title }}</strong> {{ item.caption_text }}
-              {% elseif item.caption_title %}
-                <strong class="gallery__caption-title">{{ item.caption_title }}</strong>
+              {% if meta.caption_title and meta.caption_text %}
+                <strong class="gallery__caption-title">{{ meta.caption_title }}</strong> {{ meta.caption_text }}
+              {% elseif meta.caption_title %}
+                <strong class="gallery__caption-title">{{ meta.caption_title }}</strong>
               {% else %}
-                {{ item.caption_text }}
+                {{ meta.caption_text }}
               {% endif %}
             </dd>
           {% endif %}
         </div>
+      {% endfor %}
+    </dl>
+  {% elseif gallery and gallery.length %}
+    <dl class="gallery project__gallery">
+      {% for item in gallery %}
+        {% if item.image %}
+          {% set alt_text = item.alt_text or project_name %}
+          <div class="gallery__item">
+            <dt class="gallery__image">
+              <picture>
+                <img
+                  src="{{ item.image }}"
+                  alt="{{ alt_text }}"
+                  {% if loop.first %}loading="eager"{% endif %}
+                >
+              </picture>
+            </dt>
+            {% if item.caption_title or item.caption_text %}
+              <dd class="gallery__caption">
+                {% if item.caption_title and item.caption_text %}
+                  <strong class="gallery__caption-title">{{ item.caption_title }}</strong> {{ item.caption_text }}
+                {% elseif item.caption_title %}
+                  <strong class="gallery__caption-title">{{ item.caption_title }}</strong>
+                {% else %}
+                  {{ item.caption_text }}
+                {% endif %}
+              </dd>
+            {% endif %}
+          </div>
+        {% endif %}
       {% endfor %}
     </dl>
   {% endif %}

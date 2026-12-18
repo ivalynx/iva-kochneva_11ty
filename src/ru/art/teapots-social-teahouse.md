@@ -2,7 +2,6 @@
 lang: ru
 translationKey: "art-group-teapots"
 tags: ["art_group_project"]
-order: 1
 title: "Вышитые чайники для «Социальной чайной»"
 project_title: "Вышитые чайники для «Социальной чайной»"
 details_list:
@@ -12,7 +11,6 @@ details_list:
     definition: "Варна, Болгария"
   - term: "Роль"
     definition: "Художественное руководство, разработка общего силуэта и исследование региональных орнаментов"
-result_url: "https://youtu.be/b3ZnzdvTVmc"
 result_label: "Видео с вручения работ (автор: Ирина Стеценко, г. Измаил)"
 ---
 

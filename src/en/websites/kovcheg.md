@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "project-kovcheg"
-order: 3
 title: "Mockup for Kovcheg"
 project_title: "Mockup for Kovcheg"
 details_list:
@@ -17,11 +16,9 @@ details_list:
       4. Paired heading typography using [Fontjoy](https://fontjoy.com/).
       5. Selected a hero illustration referencing the story behind the Kovcheg initiative.
       6. Designed a library of UI components with interactive states so Kovcheg's developers could assemble secondary pages consistently.
-result_url: "https://www.figma.com/file/tpbuY2IuMdC0ycuMyuOBN4/%D0%9A%D0%BE%D0%B2%D1%87%D0%B5%D0%B3?type=design&node-id=159%3A2278&mode=design&t=kVhaSzDEsBW9uKLk-1"
 result_label: "Open Figma mockup"
 gallery:
-  - image: "/assets/img/projects/kovcheg/1.png"
-    alt_text: "First screen of the Kovcheg website redesign"
+  - alt_text: "First screen of the Kovcheg website redesign"
     caption_title: ""
     caption_text: ""
 ---

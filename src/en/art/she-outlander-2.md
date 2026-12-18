@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "art-she-outlander-2"
-order: 2
 title: "She-Outlander II"
 project_title: "She-Outlander II"
 details_list:
@@ -16,8 +15,7 @@ details_list:
       - Reclaimed secondhand textiles (coarse grey linen, Central Asian ikat-printed viscose, Indian paisley-printed viscose, blended polyester/viscose shawl), polyester gold threads.
       - Hand and mechanized embroidery: traditional Russian *Krestetskaya strochka* drawn-thread openwork, raw-edge fraying, and machine zigzag.
 gallery:
-  - image: "/assets/img/projects/she-outlander-2/1.png"
-    alt_text: "Front textile panel of She-Outlander II with a coarse grey linen face, diamond-shaped Krestetskaya strochka openwork inserts, gold thread hair cascade, and ikat background"
+  - alt_text: "Front textile panel of She-Outlander II with a coarse grey linen face, diamond-shaped Krestetskaya strochka openwork inserts, gold thread hair cascade, and ikat background"
     caption_title: "Front view"
     caption_text: "Front textile panel with gold hair cascade and grey linen face"
 ---

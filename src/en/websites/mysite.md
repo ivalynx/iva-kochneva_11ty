@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "project-mysite"
-order: 5
 title: "iva-kochneva.eu"
 project_title: "iva-kochneva.eu"
 details_list:
@@ -24,11 +23,9 @@ details_list:
     definition: |
       - English and Bulgarian localizations
       - Dedicated embroidery section
-result_url: "https://github.com/ivalynx/iva-kochneva"
 result_label: "GitHub Repository"
 gallery:
-  - image: "/assets/img/projects/mysite/1.png"
-    alt_text: "First screen of the initial version of iva-kochneva.eu"
+  - alt_text: "First screen of the initial version of iva-kochneva.eu"
     caption_title: ""
     caption_text: ""
 ---

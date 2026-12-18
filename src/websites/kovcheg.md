@@ -1,7 +1,6 @@
 ---
 lang: bg
 translationKey: "project-kovcheg"
-order: 3
 title: "Макет за Ковчег"
 project_title: "Макет за Ковчег"
 details_list:
@@ -17,11 +16,9 @@ details_list:
       4. С помощта на [AI инструмент](https://fontjoy.com/) подбрах шрифтова двойка за заглавията.
       5. За акцент към заглавието на началната страница подбрах илюстрация, свързана с идеята на проекта Ковчег.
       6. Разработих система от компоненти с различни състояния, върху които програмистите на Ковчег да изграждат вътрешните страници.
-result_url: "https://www.figma.com/file/tpbuY2IuMdC0ycuMyuOBN4/%D0%9A%D0%BE%D0%B2%D1%87%D0%B5%D0%B3?type=design&node-id=159%3A2278&mode=design&t=kVhaSzDEsBW9uKLk-1"
 result_label: "Отвори макета във Figma"
 gallery:
-  - image: "/assets/img/projects/kovcheg/1.png"
-    alt_text: "Първи екран от редизайна на сайта Ковчег"
+  - alt_text: "Първи екран от редизайна на сайта Ковчег"
     caption_title: ""
     caption_text: ""
 ---

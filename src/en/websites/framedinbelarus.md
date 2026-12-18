@@ -1,7 +1,6 @@
 ---
 lang: en
 translationKey: "project-framedinbelarus"
-order: 6
 title: "framedinbelarus.net"
 project_title: "framedinbelarus.net"
 details_list:
@@ -20,11 +19,9 @@ details_list:
       3. Integrated the markup into a Vue.js + Nuxt + Sass + Webpack setup prepared by the developer.
       4. Audited the component integration and fixed layout discrepancies.
       5. Iteratively built the remaining public pages and internal builder views with clear JavaScript comments.
-result_url: "https://framedinbelarus.net/"
 result_label: "Visit framedinbelarus.net"
 gallery:
-  - image: "/assets/img/projects/framedinbelarus/1.png"
-    alt_text: "First screen of the social art project framedinbelarus.net"
+  - alt_text: "First screen of the social art project framedinbelarus.net"
     caption_title: ""
     caption_text: ""
 ---
