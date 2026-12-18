@@ -1,5 +1,6 @@
 @use 'template/container';
 @use 'template/section';
+
 body {
   position: relative;
   isolation: isolate;
@@ -8,17 +9,27 @@ body {
   color: var(--text-primary);
   transition: background-color 0.25s ease, color 0.25s ease;
 
-  &::before {
+  &::before,
+  &::after {
     content: "";
     position: fixed;
     inset: 0;
-    z-index: -1;
+    pointer-events: none;
+  }
+
+  &::before {
+    z-index: -2;
     background-image: url(../img/linen-weave.webp);
     background-repeat: repeat;
     background-size: 320px 320px;
-    pointer-events: none;
     opacity: 0.9;
     transition: filter 0.25s ease, opacity 0.25s ease;
+  }
+
+  &::after {
+    z-index: -1;
+    background-color: var(--bg-overlay);
+    transition: background-color 0.25s ease;
   }
 }
 

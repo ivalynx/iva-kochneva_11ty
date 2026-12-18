@@ -37,14 +37,14 @@
     <link rel="manifest" href="{% if lang == 'bg' %}/manifest.webmanifest{% else %}/{{ lang }}/manifest.webmanifest{% endif %}">
 </head>
 
-{% set section_class = "page-default" %}
+{% set section_class = "subject-default" %}
 {% set current_url = page.url or "" %}
 {% if "/websites" in current_url %}
-  {% set section_class = "page-websites" %}
+  {% set section_class = "subject-websites" %}
 {% elseif "/embroidery" in current_url %}
-  {% set section_class = "page-embroidery" %}
+  {% set section_class = "subject-embroidery" %}
 {% elseif "/art" in current_url %}
-  {% set section_class = "page-art" %}
+  {% set section_class = "subject-art" %}
 {% endif %}
 
 <body class="{{ section_class }}">
