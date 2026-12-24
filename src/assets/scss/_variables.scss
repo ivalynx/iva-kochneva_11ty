@@ -1,5 +1,5 @@
+/* Base light theme */
 :root {
-  /* Базовая светлая тема */
   --bg-linen: #edeae0;
   --bg-overlay: transparent;
   --surface-header: rgba(245, 241, 232, 0.90);
@@ -12,13 +12,13 @@
   --border-subtle: #cfc9bc;
   --border-strong: #a49e92;
 
-  /* Базовые акценты (Главная страница) */
+  /* Base accents (Homepage & default pages) */
   --accent-primary: #1d3557;
   --accent-secondary: #8c5a2b;
   --accent-soft: #e8eef5;
 }
 
-/* Автоматическая тёмная тема по системным настройкам */
+/* Automatic dark theme by OS preference */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg-linen: #191815;
@@ -39,7 +39,7 @@
   }
 }
 
-/* Принудительная тёмная тема от пользователя */
+/* Explicit dark theme toggle */
 :root[data-theme="dark"] {
   --bg-linen: #191815;
   --bg-overlay: transparent;
@@ -56,87 +56,6 @@
   --accent-primary: #8ab4f8;
   --accent-secondary: #e0a96d;
   --accent-soft: #222c3d;
-}
-
-/* ==========================================================================
-   Раздел: ВЕБ-САЙТЫ (Кобальт и охра)
-   ========================================================================== */
-body.subject-websites {
-  --bg-overlay: rgba(53, 84, 100, 0.12);
-  --surface-main: rgba(248, 251, 254, 0.89);
-  --accent-primary: #1b4965;
-  --accent-secondary: #9c6615;
-  --accent-soft: #ebf2f7;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) body.subject-websites {
-    --bg-overlay: rgba(42, 92, 122, 0.24);
-    --surface-main: rgba(25, 31, 36, 0.89);
-    --accent-primary: #7cc0e8;
-    --accent-secondary: #eab668;
-    --accent-soft: #1e2c38;
-  }
-}
-:root[data-theme="dark"] body.subject-websites {
-  --bg-overlay: rgba(42, 92, 122, 0.24);
-  --surface-main: rgba(25, 31, 36, 0.89);
-  --accent-primary: #7cc0e8;
-  --accent-secondary: #eab668;
-  --accent-soft: #1e2c38;
-}
-
-/* ==========================================================================
-   Раздел: ВЫШИВКА (Марена / терракота)
-   ========================================================================== */
-body.subject-embroidery {
-  --bg-overlay: rgba(155, 74, 60, 0.12);
-  --surface-main: rgba(253, 249, 248, 0.89);
-  --accent-primary: #9b2226;
-  --accent-secondary: #5c614e;
-  --accent-soft: #f9ecec;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) body.subject-embroidery {
-    --bg-overlay: rgba(140, 62, 52, 0.22);
-    --surface-main: rgba(34, 26, 26, 0.89);
-    --accent-primary: #f28482;
-    --accent-secondary: #b7bfa3;
-    --accent-soft: #381e1f;
-  }
-}
-:root[data-theme="dark"] body.subject-embroidery {
-  --bg-overlay: rgba(140, 62, 52, 0.22);
-  --surface-main: rgba(34, 26, 26, 0.89);
-  --accent-primary: #f28482;
-  --accent-secondary: #b7bfa3;
-  --accent-soft: #381e1f;
-}
-
-/* ==========================================================================
-   Раздел: АРТ (Сливовый икат и старое золото)
-   ========================================================================== */
-body.subject-art {
-  --bg-overlay: rgba(94, 75, 99, 0.12);
-  --surface-main: rgba(252, 248, 251, 0.89);
-  --accent-primary: #6d1a4c;
-  --accent-secondary: #8c6d1f;
-  --accent-soft: #f5ecf2;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) body.subject-art {
-    --bg-overlay: rgba(122, 58, 98, 0.22);
-    --surface-main: rgba(33, 25, 31, 0.89);
-    --accent-primary: #e598c7;
-    --accent-secondary: #e2c06b;
-    --accent-soft: #361a29;
-  }
-}
-:root[data-theme="dark"] body.subject-art {
-  --bg-overlay: rgba(122, 58, 98, 0.22);
-  --surface-main: rgba(33, 25, 31, 0.89);
-  --accent-primary: #e598c7;
-  --accent-secondary: #e2c06b;
-  --accent-soft: #361a29;
 }
 
 /* Fonts */

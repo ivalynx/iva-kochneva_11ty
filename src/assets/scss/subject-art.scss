@@ -1,0 +1,25 @@
+body.subject-art {
+  --bg-overlay: rgba(94, 75, 99, 0.12);
+  --surface-main: rgba(252, 248, 251, 0.89);
+  --accent-primary: #6d1a4c;
+  --accent-secondary: #8c6d1f;
+  --accent-soft: #f5ecf2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.subject-art {
+    --bg-overlay: rgba(122, 58, 98, 0.22);
+    --surface-main: rgba(33, 25, 31, 0.89);
+    --accent-primary: #e598c7;
+    --accent-secondary: #e2c06b;
+    --accent-soft: #361a29;
+  }
+}
+
+:root[data-theme="dark"] body.subject-art {
+  --bg-overlay: rgba(122, 58, 98, 0.22);
+  --surface-main: rgba(33, 25, 31, 0.89);
+  --accent-primary: #e598c7;
+  --accent-secondary: #e2c06b;
+  --accent-soft: #361a29;
+}

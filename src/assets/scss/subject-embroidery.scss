@@ -1,0 +1,25 @@
+body.subject-embroidery {
+  --bg-overlay: rgba(155, 74, 60, 0.12);
+  --surface-main: rgba(253, 249, 248, 0.89);
+  --accent-primary: #9b2226;
+  --accent-secondary: #5c614e;
+  --accent-soft: #f9ecec;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.subject-embroidery {
+    --bg-overlay: rgba(140, 62, 52, 0.22);
+    --surface-main: rgba(34, 26, 26, 0.89);
+    --accent-primary: #f28482;
+    --accent-secondary: #b7bfa3;
+    --accent-soft: #381e1f;
+  }
+}
+
+:root[data-theme="dark"] body.subject-embroidery {
+  --bg-overlay: rgba(140, 62, 52, 0.22);
+  --surface-main: rgba(34, 26, 26, 0.89);
+  --accent-primary: #f28482;
+  --accent-secondary: #b7bfa3;
+  --accent-soft: #381e1f;
+}

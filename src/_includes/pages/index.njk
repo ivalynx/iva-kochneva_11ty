@@ -2,28 +2,86 @@
 layout: base.njk
 ---
 
-<article class="container__item section about-me" id="about">
-  <img eleventy:formats="webp" src="/assets/img/Iva Kochneva-bg-transparent.png" alt="{{ alt_ivaPhoto}}" class="about-me__photo">
-  <div class="about-me__text">
+{% set lang_prefix = "" if lang == "bg" else "/" + lang %}
+
+<article class="section media-split" id="about">
+  <img eleventy:formats="webp" src="/assets/img/Iva Kochneva-bg-transparent.png" alt="{{ alt_ivaPhoto }}" class="media-split__media">
+  <div class="media-split__body">
+    {% if hero_title %}
+      <h1 class="title title_2 media-split__title">{{ hero_title }}</h1>
+    {% endif %}
     {{ content | safe }}
   </div>
 </article>
 
-<article class="container__item section">
-{% macro renderNavListItem(entry) %}
-<li class="main-menu__item{% if entry.url == page.url %} current{% endif %}">
-  <a href="{{ entry.url }}">{{ entry.title }}</a>
-</li>
-{% endmacro %}
+{% if directions %}
+<section class="section" aria-labelledby="directions-title">
+  <h2 class="title title_2" id="directions-title">{{ directions_title }}</h2>
+  <div class="card-grid">
+    {% for item in directions %}
+      {% set section_url = lang_prefix + "/" + item.theme + "/" %}
+      <article class="card{% if item.featured %} card_featured{% endif %}">
+        <h3 class="title title_3 card__title">
+          <a href="{{ section_url }}" class="card__title-link">{{ item.title }}</a>
+        </h3>
+        <p class="card__text">{{ item.desc }}</p>
+        {% if item.details %}
+          <p class="card__details">{{ item.details }}</p>
+        {% endif %}
+        <p class="card__action">
+          <a href="{{ section_url }}" class="card__link">{{ item.link_label or more }}</a>
+        </p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
 
-{{ you_can_see_my_things }}
-{% set navPages = collections.all | eleventyNavigation %}
+{% if principles_list %}
+<section class="section" aria-labelledby="principles-title">
+  <h2 class="title title_2" id="principles-title">{{ principles_title }}</h2>
+  <dl class="list-define">
+    {% for item in principles_list %}
+      <dt class="list-define__term">{{ item.term }}</dt>
+      <dd class="list-define__defines">{{ item.definition }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endif %}
 
-  <ul>
-    {%- for entry in navPages %}
-      {% if entry.url.startsWith("/" + page.lang + "/") or (page.lang == "bg" and not entry.url.startsWith("/en/") and not entry.url.startsWith("/ru/")) %}
-        {{ renderNavListItem(entry) }}
-      {% endif %}
-    {%- endfor -%}
+{% if workflow_steps %}
+<section class="section" aria-labelledby="workflow-title">
+  <h2 class="title title_2" id="workflow-title">{{ workflow_title }}</h2>
+  <dl class="list-define">
+    {% for step in workflow_steps %}
+      <dt class="list-define__term">{{ step.term }}</dt>
+      <dd class="list-define__defines">{{ step.definition }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endif %}
+
+{% if facts_list %}
+<section class="section" aria-labelledby="facts-title">
+  <h2 class="title title_2" id="facts-title">{{ facts_title }}</h2>
+  <ul class="bullet-list">
+    {% for fact in facts_list %}
+      <li>{{ fact }}</li>
+    {% endfor %}
   </ul>
-</article>
+</section>
+{% endif %}
+
+{% if contact_title or contact_intro %}
+<section class="section callout" aria-labelledby="contact-cta-title">
+  {% if contact_title %}
+    <h2 class="title title_2" id="contact-cta-title">{{ contact_title }}</h2>
+  {% endif %}
+  {% if contact_intro %}
+    <p class="callout__text">{{ contact_intro }}</p>
+  {% endif %}
+  {% if contact_form_note %}
+    <p class="callout__note">{{ contact_form_note }}</p>
+  {% endif %}
+</section>
+{% endif %}

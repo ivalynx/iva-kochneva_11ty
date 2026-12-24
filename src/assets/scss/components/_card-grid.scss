@@ -1,0 +1,11 @@
+@use '../mixin' as m;
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+
+  @include m.for-size(laptop) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
