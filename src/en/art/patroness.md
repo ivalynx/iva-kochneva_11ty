@@ -16,7 +16,8 @@ details_list:
     definition: |
       - Lavender linen shirt, six-color cotton embroidery threads (DMC).
       - Counted cross-stitch and backstitch based on an original reproducible embroidery chart (available in full-color and muted gray monochrome versions).
-    alt_text: "Wearable prototype of The Patroness on a lavender linen shirt with the six-color Oranta motif stitched over the left chest"
+gallery:
+  - alt_text: "Wearable prototype of The Patroness on a lavender linen shirt with the six-color Oranta motif stitched over the left chest"
     caption_title: "Wearable prototype"
     caption_text: "Lavender linen shirt created during the «How Are You?» residency, June 2024"
   - alt_text: "Close-up detail of the six-color counted cross-stitch Patroness motif"

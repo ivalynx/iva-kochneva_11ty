@@ -5,60 +5,82 @@ translationKey: "websites"
 eleventyNavigation:
   key: websites-en
   title: "Websites"
-title: "My Websites"
-page_title: "Web Development"
-intro_text: "A list of projects I have worked on."
+title: "Websites, Newsletters & Digital Tools"
+page_title: "Websites, Newsletters & Help with Digital Tools"
+intro_text: "I build lightweight, accessible, and semantic websites, responsive HTML emails, and Figma mockups, and help people calmly master digital services."
 
-advantages_before: "I create clean, responsive, cross-browser, semantic HTML/CSS markup for websites and email templates, and I also work on web accessibility."
+advantages_before: "In my web work, I rely on proven standards: responsiveness, semantic markup, accessibility, and clean performance across modern browsers. This makes a website equally clear and convenient for both humans and bots — from search engines to modern AI agents."
 advantages_block:
-  summary: "What is this and why does it matter?"
+  summary: "What does this mean in practice and why is it needed?"
   items:
     - term: "Responsiveness"
-      definition: "A layout approach in which the finished page adapts to the device it is opened on, adjusting its design accordingly. Previously, websites were accessed only from desktop computers, but since the mid-2000s, the share of users browsing the internet from mobile devices has been growing. You have probably used online services from your phone many times yourself. You may have noticed that some websites are very convenient to use on a phone, while others look strange, broken, and awkward. This happens because the website creator did not take care of mobile responsiveness, leaving the browser to adapt the site however it can. The share of mobile users also depends on the country and the website's topic. It is constantly growing and in some areas has already reached 80% of all users. This factor is also important for SEO: websites that work well on mobile devices rank higher in search engine results than non-responsive sites."
+      definition: "The page adapts to the screen size of the device on which it is opened. A large share of people browse the web from smartphones, and if the mobile version is not planned in advance, the browser will squeeze the page however it can — reading text and tapping buttons becomes uncomfortable. Proper adaptation also matters for search engines: mobile-friendly websites receive priority in search results. At the same time, clean responsive markup — free of redundant wrappers and duplicate blocks for different screens — helps both search crawlers and AI agents read the page content without distortion."
     - term: "Semantic Markup"
-      definition: "This is a very important factor affecting a website's search engine ranking (SEO). Search engine crawlers do not know what a website looks like to a human, nor do they need to: they rely on its markup and parse it according to specific rules. A menu should be marked up as a menu, and headings as headings, with each heading assigned its proper level depending on the text it belongs to. Semantic markup and build quality are also critical for users with visual impairments who rely on screen readers (special programs that read aloud everything on a website)."
+      definition: "A clean, logical HTML structure free of piled-up redundant wrappers: a menu is marked up as a menu, headings follow a clear hierarchy, and lists and buttons are called by their proper names. Search crawlers and AI agents do not see visual styling with eyes — they read the code itself. Today, more and more people never open a website directly at all, instead receiving information from it through AI assistants. Well-crafted semantic markup enables both search engines and AI agents to recognize the meaning and structure of a page accurately — just as clearly as a sighted person does. It is also critical for people with visual impairments who rely on screen readers — programs that read screen content aloud."
     - term: "Accessibility"
-      definition: "Allows a wide variety of people to use your website comfortably: people with visual or motor impairments, as well as anyone on a slow internet connection. Accessibility practices are what make a phone number on a website clickable, allowing a user to contact you simply by tapping or clicking it (even if they are browsing from a desktop computer or tablet instead of a phone), rather than selecting it, copying it, switching to another app, pasting it, and only then placing the call. Depending on a website's topic, specific legal accessibility requirements may also apply. I know how to meet these requirements without increasing development effort."
+      definition: "The ability for a wide variety of people to use a website comfortably: people with visual or motor differences, keyboard navigators, or simply anyone on a slow internet connection. Accessibility practices are what make a phone number clickable so someone can reach you in a single tap — without selecting, copying, and switching between apps. In addition, websites in certain sectors are subject to legal accessibility requirements, and I know how to build them directly into the foundation of the markup without inflating the workload."
     - term: "Cross-Browser Compatibility"
-      definition: "Necessary so that a website looks roughly the same and functions consistently across different devices. This is not always possible automatically because browsers (the programs you use to browse the internet) do not always handle the same code simultaneously or identically. Modern browsers constantly add support for new features, not always at the same time or in the same way. Meanwhile, older browser versions running on older operating systems cannot support newer features. All of this must be taken into account so the site looks reasonably consistent for every user."
-advantages_after: "Before starting work, I hold a call with the client to go through all of their requirements. I document them in writing, confirm them with the client, and only then begin work. After each stage, I send a written report on the work completed and verify that everything is accurate. If needed, I make revisions and apply changes—repeating this at every stage so the client gets exactly what they want."
+      definition: "Different browsers and devices can process the exact same code slightly differently. In my standard work, I rely on modern web standards so the website runs predictably and cleanly across current browsers. Thanks to my web development experience since 2008, I can also build markup supporting legacy browsers (all the way back to IE7) if your project requires it — such work is discussed and priced under a separate rate."
+advantages_after: |
+  Before starting work, I gather as much information as possible about the task, constraints, and desired result — in writing or on a short call if that makes establishing contact easier. Direct communication with the client matters to me: the fewer intermediaries there are, the lower the risk of a game of broken telephone and distorted details. This approach helps tailor a solution specifically to you rather than to a spherical client in a vacuum — while also keeping revisions during the process to a minimum.
 
-services_before: "What I can do for you:"
+  I put all agreements in writing and confirm them with you before we start. From there, the work moves step by step at a comfortable asynchronous pace: after each stage, you receive an interim result so you can calmly review the work and adjust small details in time. Training and written guides are never forced on you — they are a separate option that we add only if needed.
+
+services_before: "How I Can Help"
 services_list:
-  - title: "a website;"
-    desc: "From your ready-made design mockup or one I design for you. If a designer hasn't planned how the website will adapt to different screen sizes, I can handle that for them."
-  - title: "A landing page or a multi-page website, with no limits."
-    desc: ""
+  - title: "Websites of Any Scale — from a Landing Page to a Multi-Page Project"
+    desc: "Built from your existing mockup or from a design created specifically for the task. If a designer has not worked out how the layout adapts across different screens, I will take care of that part myself."
     services_block:
-      summary: "In the format that works best for you"
+      summary: "Formats Your Website Can Be Built In"
       items:
-        - term: "Classic HTML + CSS + JS file bundle"
-          definition: "Can be uploaded to your server via FTP. The advantage: the site is ready to go and will load for visitors as fast as your hosting allows."
-        - term: "WebPack-based build"
-          definition: "A modern option that can be run either on a local computer or on a prepared hosting service, provided additional software is installed. This option can also help save on hosting: I will deploy it on my GitHub account and configure it to open on your domain. In that case, all future edits to the site will need to be made through me."
-        - term: "Design and integration into a CMS"
-          definition: "This can be WordPress, Joomla, Bitrix, or any other CMS you use, including custom-built systems. If you don't have one yet but would like one, I can help you choose a technical solution and set it up for you."
-        - term: "On a no-code platform"
-          definition:
-            - "You will be able to edit your website on your own, and to make that easier, I will write a detailed guide created specifically for your site."
-            - "I recommend using Webflow, but if you would like to use another service, I can build it there too."
-  - title: "a well-crafted HTML email template;"
-    desc: "It will look good on any device, from a phone to a widescreen monitor, regardless of whether the recipient has image loading turned on or off (email clients love to block images by default). A two- or three-column email will automatically stack into a single column on small screens. Not every email template service can offer this capability."
-  - title: "I can prepare the template for use"
-    desc: "<ul class='list'><li class='list__item'>in your email generation system (with template markup for conditionals and loops);</li><li class='list__item'>in an email marketing service (manual section assembly with written notes explaining where to place each piece).</li></ul>"
-  - title: "a website design in Figma;"
-    desc: "With 3–5 responsive layout variations for different screen sizes and clean structure so other people can work with the mockup comfortably."
+        - term: "Classic Set of HTML + CSS + JS Files"
+          definition: "Ready-to-deploy static files that can be uploaded straight to your hosting via FTP. Such a website loads as fast as your server allows."
+        - term: "11ty Static Build"
+          definition: "A modern static setup that can run locally or on configured hosting. It is also handy for saving on server costs: I can host the project on GitHub and connect it to your domain (in that case, content updates are made through me)."
+        - term: "Integrating Markup into Your CMS or Working with Existing Code"
+          definition: "I work with WordPress, Joomla, Bitrix, custom admin panels, and raw code — including projects left over from earlier times. One important condition: choosing, installing, configuring, updating, and maintaining the CMS itself remain on the client's side."
+        - term: "No-Code Platform Build"
+          definition: "A convenient option if you plan to edit the website on your own. I usually suggest Webflow, though I can also build your project on another platform of your choice. A detailed guide tailored specifically to your website can be ordered as an add-on if you need one."
+  - title: "Responsive HTML Email Templates"
+    desc: "Emails that look neat on phones and desktops alike — even when an email client blocks image loading by default. Multi-column grids cleanly reflow into a single column on small screens. I can prepare a template for your automated email generation system (including service markup for conditionals and loops) or for an email marketing platform — with clear text notes showing where to place each block."
+  - title: "Website and Interface Design in Figma"
+    desc: "Mockups designed around contrast, readability, and user logic: three to five responsive screen adaptations and a tidy component structure that is comfortable for other front-end coders and developers to work with."
+  - title: "Training and Help with Digital Tools"
+    desc: "I translate complex topics into clear human language without technical snobbery. I can help you figure out a new service, application, website builder, or device setup, put together a clear written guide for your tasks, or run a calm one-on-one training session offline or online (with screen sharing in the latter case). Billed hourly — starting from one hour."
 
-prices_title: "Pricing"
+prices_title: "How Pricing and Timelines Are Calculated"
+prices_intro: |
+  Pricing and timelines for any task are calculated from the scope of work, factoring in the use of modern tools. Before starting, I provide and document a preliminary estimate in writing — it applies assuming only a small number of minor adjustments are needed along the way.
+
+  That is precisely why I gather detailed inputs directly from the client before work begins: it prevents misunderstandings and helps us stay on schedule. If requirements change mid-project or revisions grow noticeably larger, the extra scope is discussed and priced separately.
+
+  I plan timelines around my actual working rhythm: my standard workday is up to six hours of effective focused time. In urgent cases, I can work long shifts — up to twelve hours in a single block — but that pace is very costly for me in personal resources, so I try to avoid rush jobs, and when genuinely unavoidable they are billed at a substantially higher rate.
+
+# Archive of previous prices (commented out in YAML until the hourly rate is recalculated — excluded from generated HTML):
+# - Webflow without graphics: from one working day, 90 €
+# - Webflow with graphics and illustrations: from two working days, 130 €
+# - Webflow add-ons:
+#   * animation on the free plan — 10 €
+#   * animation on a paid plan (the plan itself previously cost 145 €) — 15 €
+#   * templates for new pages — 15 €
+#   * detailed instructions on using templates — 25 €
+#   * custom domain connection — 10 €
 prices_list:
-  - title: "Webflow Website"
+  - title: "Website on Webflow"
     items:
-      - title: "Without illustrations or colors, with your copy"
-        desc: "<ul class='list bullet-list'><li><strong>Turnaround</strong>: from 1 business day</li><li><strong>Price</strong>: €90</li></ul><p>Includes:</p><ul class='list bullet-list'><li>mobile responsiveness so the site looks and works roughly the same across devices;</li><li>color selection;</li><li>font selection so everything works and reads cleanly everywhere;</li><li>semantic markup so users with accessibility needs can use the site and search engine crawlers don't get lost;</li><li>free domain name in the format https://site-name-random-set-of-characters.webflow.io/</li></ul>"
-      - title: "Full-color website with your copy and illustrations"
-        desc: "<ul class='list bullet-list'><li><strong>Turnaround</strong>: from 2 business days</li><li><strong>Price</strong>: €130</li></ul><p>Includes:</p><ul class='list bullet-list'><li>mobile responsiveness so the site looks and works roughly the same across devices;</li><li>color selection;</li><li>font selection so everything works and reads cleanly everywhere;</li><li>semantic markup so users with accessibility needs can use the site and search engine crawlers don't get lost;</li><li>free domain name in the format https://site-name-random-set-of-characters.webflow.io/</li></ul>"
-      - title: "Additional services for an extra fee"
-        desc: "<ul class='list bullet-list'><li>with element animations on the free Webflow plan &mdash; €10 <span class='note'>(may noticeably increase the response time of animated elements on the page)</span></li><li>with animations on the paid Webflow plan (€145) &mdash; €15 <span class='note'>(you will also need this plan for the site to display on a custom domain name)</span></li><li>creating templates to make adding new pages to the site easier &mdash; €15 <span class='note'>(header, footer, and what goes in between)</span></li><li>detailed instructions on how to create new pages using the templates &mdash; €25;</li><li>sourcing, generating, or drawing illustrations &mdash; depends on the scope of work;</li><li>writing or editing copy &mdash; depends on the scope of work;</li><li>setting up the site to display on a custom domain name &mdash; €10.</li></ul>"
+      - title: "Minimalist Website without Graphics, Using Your Copy"
+        # List item for restoring a fixed or hourly price line later:
+        # <li><strong>Price</strong>: calculated individually based on hours worked</li>
+        desc: "<ul class='list bullet-list'><li><strong>Estimated timeline</strong>: from one working day</li></ul><p>Included:</p><ul class='list bullet-list'><li>mobile responsiveness so the website looks and works properly across devices;</li><li>selection of a base color palette;</li><li>selection of readable fonts;</li><li>semantic, accessible markup free of bloated code — built for humans, screen readers, search engines, and AI agents;</li><li>a free test subdomain in the form https://site-name.webflow.io/.</li></ul>"
+      - title: "Website with Your Copy, Graphics, and Illustrations"
+        # List item for restoring a fixed or hourly price line later:
+        # <li><strong>Price</strong>: calculated individually based on hours worked</li>
+        desc: "<ul class='list bullet-list'><li><strong>Estimated timeline</strong>: from two working days</li></ul><p>Included:</p><ul class='list bullet-list'><li>mobile responsiveness so the website looks and works properly across devices;</li><li>a color palette matched to the style of your illustrations;</li><li>selection of readable fonts;</li><li>semantic, accessible markup free of bloated code — built for humans, screen readers, search engines, and AI agents;</li><li>a free test subdomain in the form https://site-name.webflow.io/.</li></ul>"
+      - title: "Optional Add-Ons on Request"
+        desc: "<ul class='list bullet-list'><li>element animations on Webflow's free plan <span class='note'>(may noticeably increase response time on animated elements)</span>;</li><li>animations on a paid Webflow plan <span class='note'>(the paid plan itself is billed separately under the platform's current terms — and is also required to connect a custom domain)</span>;</li><li>reusable templates for new pages <span class='note'>(header, footer, and base layout grid)</span>;</li><li>a detailed guide on creating new pages from those templates;</li><li>selecting, generating, or illustrating custom graphics;</li><li>copywriting or editing;</li><li>connecting a custom domain name.</li></ul>"
+  - title: "Front-End Markup, Design, Newsletters & Training"
+    desc: "<ul class='list bullet-list'><li><strong>Training and help with digital tools</strong>: billed hourly, starting from one hour.</li><li><strong>Front-end markup, Figma design, and email templates</strong>: preliminary estimate based on your mockup or task description (assuming minimal revisions).</li><li><strong>Legacy browser support (back to IE7)</strong>: priced under a separate rate.</li></ul>"
 
 portfolio_title: "Portfolio"
+portfolio_intro: "Examples of projects I have worked on."
 ---

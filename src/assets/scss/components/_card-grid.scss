@@ -6,6 +6,10 @@
   gap: 1.25rem;
 
   @include m.for-size(laptop) {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+.card-grid > .card_featured {
+  grid-column: 1 / -1;
 }
