@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test eleventy/*.test.js",
     "sass:build": "sass src/assets/scss/style.scss:_site/assets/css/style.css src/assets/scss/subject-websites.scss:_site/assets/css/subject-websites.css src/assets/scss/subject-embroidery.scss:_site/assets/css/subject-embroidery.css src/assets/scss/subject-art.scss:_site/assets/css/subject-art.css --style=compressed --no-source-map",
     "sass:watch": "sass src/assets/scss/style.scss:_site/assets/css/style.css src/assets/scss/subject-websites.scss:_site/assets/css/subject-websites.css src/assets/scss/subject-embroidery.scss:_site/assets/css/subject-embroidery.css src/assets/scss/subject-art.scss:_site/assets/css/subject-art.css --watch",
     "eleventy:serve": "npx @11ty/eleventy --serve",

@@ -57,8 +57,8 @@ contact_intro: "Write to me in any convenient way if you would like to order cus
 # contact_form_note: "I will reply by email or in the messenger you choose."
 ---
 
-Hi! I'm&nbsp;Iva Kochneva. I&nbsp;do custom embroidery on&nbsp;natural fabrics, design and&nbsp;code websites, help people master digital tools, and&nbsp;practice textile art.
+Hi! I'm Iva Kochneva. I do custom embroidery on natural fabrics, design and code websites, help people master digital tools, and practice textile art.
 
-In&nbsp;all areas I&nbsp;rely on&nbsp;structural precision, naturalness, and&nbsp;respect for&nbsp;the&nbsp;person: I&nbsp;break a&nbsp;task down into details and&nbsp;assemble a&nbsp;solution precisely tailored to&nbsp;specific needs, without templates or&nbsp;fuss. Proven, truly working mechanisms matter in&nbsp;the&nbsp;work&nbsp;— so that the&nbsp;final piece fits accurately, doesn't pinch or&nbsp;chafe, and&nbsp;lasts a&nbsp;long time. The scale of&nbsp;a&nbsp;task doesn't intimidate me: I&nbsp;approach both intimate commissions and&nbsp;large projects with the&nbsp;same care.
+In all areas I rely on structural precision, naturalness, and respect for the person: I break a task down into details and assemble a solution precisely tailored to specific needs, without templates or fuss. Proven, truly working mechanisms matter in the work — so that the final piece fits accurately, doesn't pinch or chafe, and lasts a long time. The scale of a task doesn't intimidate me: I approach both intimate commissions and large projects with the same care.
 
-I&nbsp;live in&nbsp;Varna, Bulgaria, and&nbsp;work with people all over the&nbsp;world&nbsp;— even on&nbsp;the&nbsp;opposite side of&nbsp;the&nbsp;globe. Distance and&nbsp;time zones are&nbsp;just numbers: a&nbsp;short call helps establish contact, screen sharing&nbsp;— to sort out every nuance, and&nbsp;calm correspondence&nbsp;— to bring the&nbsp;task to&nbsp;a&nbsp;clean result without being tied to&nbsp;one city.
+I live in Varna, Bulgaria, and work with people all over the world — even on the opposite side of the globe. Distance and time zones are just numbers: a short call helps establish contact, screen sharing — to sort out every nuance, and calm correspondence — to bring the task to a clean result without being tied to one city.

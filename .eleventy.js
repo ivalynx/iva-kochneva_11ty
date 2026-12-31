@@ -2,8 +2,15 @@ import { EleventyI18nPlugin } from "@11ty/eleventy";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
 import fs from "node:fs";
+import { typografHtml } from "./eleventy/typograf.js";
 
 export default function(eleventyConfig) {
+  eleventyConfig.addTransform("typograf", (content, outputPath) => {
+    if (outputPath && outputPath.endsWith(".html")) {
+      return typografHtml(content);
+    }
+    return content;
+  });
 
   let mdParser;
   eleventyConfig.amendLibrary("md", (mdLib) => {
