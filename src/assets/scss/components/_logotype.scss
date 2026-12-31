@@ -6,20 +6,38 @@
   align-items: center;
   text-decoration: none;
   color: var(--text-primary);
-}
-.logotype__img {
-  flex-shrink: 1;
-  width: 74px;
-  height: 102px;
-  margin-right: 28px;
-  @include m.for-size(small-phone) {
-    // display: none;
+  transition: color v.$transition-speed ease;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--accent-primary);
   }
 }
+
+.logotype__img {
+  flex-shrink: 0;
+  width: 28px;
+  height: 39px;
+  margin-right: 0.5rem;
+
+  @include m.for-size(laptop) {
+    width: 36px;
+    height: 50px;
+    margin-right: 0.75rem;
+  }
+}
+
 .logotype__text {
   font-family: v.$titleFontFamily;
-  font-size: v.$fontSizeLogo;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.12;
   word-break: keep-all;
+
+  @include m.for-size(laptop) {
+    font-size: 1.1rem;
+  }
+
   & > * {
     display: block;
   }
