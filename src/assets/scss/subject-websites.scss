@@ -1,25 +1,25 @@
 body.subject-websites {
   --bg-overlay: rgba(53, 84, 100, 0.12);
-  --surface-main: rgba(248, 251, 254, 0.89);
+  --surface-main: rgba(248, 251, 254, 0.93);
   --accent-primary: #1b4965;
-  --accent-secondary: #9c6615;
+  --accent-secondary: #8a570e;
   --accent-soft: #ebf2f7;
+}
+
+@mixin websites-dark-tokens {
+  --bg-overlay: rgba(42, 92, 122, 0.24);
+  --surface-main: rgba(29, 36, 42, 0.92);
+  --accent-primary: #7cc0e8;
+  --accent-secondary: #eab668;
+  --accent-soft: #1e2c38;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) body.subject-websites {
-    --bg-overlay: rgba(42, 92, 122, 0.24);
-    --surface-main: rgba(25, 31, 36, 0.89);
-    --accent-primary: #7cc0e8;
-    --accent-secondary: #eab668;
-    --accent-soft: #1e2c38;
+    @include websites-dark-tokens;
   }
 }
 
 :root[data-theme="dark"] body.subject-websites {
-  --bg-overlay: rgba(42, 92, 122, 0.24);
-  --surface-main: rgba(25, 31, 36, 0.89);
-  --accent-primary: #7cc0e8;
-  --accent-secondary: #eab668;
-  --accent-soft: #1e2c38;
+  @include websites-dark-tokens;
 }
