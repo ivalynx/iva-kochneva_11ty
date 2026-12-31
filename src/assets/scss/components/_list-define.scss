@@ -5,26 +5,42 @@
     margin-top: 0.75em;
   }
 }
+
 %list-define__item {
   margin-bottom: 0.5em;
 }
+
 .list-define__term {
   @extend %list-define__item;
   margin-top: 0.75em;
-  display: list-item;
+  display: block;
+  position: relative;
+  padding-left: 1rem;
   font-family: v.$titleFontFamily;
   font-size: v.$fontSizeTitle3;
   font-weight: 600;
   color: var(--accent-primary);
-  list-style: square inside none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 6px;
+    height: 6px;
+    background-color: var(--accent-primary);
+  }
+
   &:first-child {
     margin-top: 0;
   }
 }
+
 .list-define__defines {
-  margin-left: 1.75em;
+  margin-left: 1rem;
   @extend %list-define__item;
   color: var(--text-primary);
+
   &:last-of-type {
     margin-bottom: 0;
   }
