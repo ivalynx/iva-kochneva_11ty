@@ -1,11 +1,11 @@
 ---
 layout: base.njk
 ---
-<div class="error-page">
+<section class="section error-page">
     <h1>{{ error_title }}</h1>
     <p>{{ error_message }}</p>
     <a href="{{ "/" | locale_url }}">{{ back_to_home_label }}</a>
-</div>
+</section>
 
 {# Скрипт только для корневой страницы 404, чтобы перенаправить на нужный язык #}
 {% if lang == 'bg' %}
