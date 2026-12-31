@@ -7,7 +7,7 @@
   gap: 2rem;
 
   @include m.for-size(laptop) {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -32,6 +32,17 @@
     height: auto;
     border: 1px solid var(--border-subtle);
     border-radius: 4px;
+    transition: border-color v.$transition-speed ease;
+  }
+}
+
+.gallery__image-link {
+  display: block;
+  border-radius: 4px;
+
+  &:hover img,
+  &:focus-visible img {
+    border-color: var(--accent-primary);
   }
 }
 
@@ -52,6 +63,12 @@
   margin-bottom: 0;
   font-family: v.$titleFontFamily;
   font-weight: 500;
+
+  a {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-family: inherit;
+  }
 }
 
 .gallery__caption {

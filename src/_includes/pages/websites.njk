@@ -107,9 +107,11 @@ layout: base.njk
         <div class="gallery__item">
           {% if cover_image %}
             <dt class="gallery__image">
-              <picture>
-                <img src="{{ cover_image }}" alt="{{ cover_alt }}">
-              </picture>
+              <a href="{{ project.url }}" class="gallery__image-link">
+                <picture>
+                  <img src="{{ cover_image }}" alt="{{ cover_alt }}">
+                </picture>
+              </a>
             </dt>
           {% endif %}
           <dd class="gallery__title">
