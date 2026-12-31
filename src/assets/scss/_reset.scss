@@ -1,119 +1,169 @@
-@use 'mixin' as m;
+@use 'variables' as v;
 
 /*
-	HTML5 Reset :: style.css
-	----------------------------------------------------------
-	We have learned much from/been inspired by/taken code where offered from:
-	
-	Eric Meyer					:: http://ericmeyer.com
-	HTML5 Doctor				:: http://html5doctor.com
-	and the HTML5 Boilerplate	:: http://html5boilerplate.com
-	
--------------------------------------------------------------------------------*/
-
-/* Let's default this puppy out
+	HTML5 Reset (modernized)
+	Based on Eric Meyer / HTML5 Doctor / HTML5 Boilerplate
 -------------------------------------------------------------------------------*/
 
 html, body, body div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp, small, strong, sub, sup, var, b, i, dl, dt, dd, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, figure, footer, header, hgroup, menu, nav, section, time, mark, audio, video {
-	margin: 0;
-	padding: 0;
-	border: 0;
-	outline: 0;
-	font-family: 'Roboto', "MS Sans Serif", "MS Serif", "Arial", "Helvetica", "Verdana", "Geneva", sans-serif;
-	font-size: 100%;
-	vertical-align: baseline;
-	background: transparent;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
 }
 
-article, aside, figure, footer, header, hgroup, nav, section {display: block;}
+article, aside, figure, footer, header, hgroup, nav, section {
+  display: block;
+}
 
 img,
 object,
-embed {max-width: 100%;}
-
-html {overflow-y: auto;}
-
-ul {list-style: none;}
-
-blockquote, q {quotes: none;}
-
-blockquote:before, 
-blockquote:after, 
-q:before, 
-q:after {content: ''; content: none;}
-
-a {margin: 0; padding: 0; font-size: 100%; color: inherit; vertical-align: baseline; background: transparent;}
-
-del {text-decoration: line-through;}
-
-abbr[title], dfn[title] {border-bottom: 1px dotted #000; cursor: help;}
-
-table {border-collapse: collapse; border-spacing: 0;}
-th {font-weight: bold; vertical-align: bottom;}
-td {font-weight: normal; vertical-align: top;}
-
-hr {display: block; height: 1px; border: 0; border-top: 1px solid #ccc; margin: 1em 0; padding: 0;}
-
-input, select {vertical-align: middle;}
-
-pre {
-	white-space: pre;
-	white-space: pre-wrap;
-	white-space: pre-line;
-	word-wrap: break-word;
+embed {
+  max-width: 100%;
 }
 
-input[type="radio"] {vertical-align: text-bottom;}
-input[type="checkbox"] {vertical-align: bottom; *vertical-align: baseline;}
-.ie6 input {vertical-align: text-bottom;}
+html {
+  font-size: 100%;
+  overflow-y: auto;
+}
 
-select, input, textarea {font: 99% sans-serif;}
+ul {
+  list-style: none;
+}
 
-table {font-size: inherit; font: 100%;}
+blockquote, q {
+  quotes: none;
+}
 
-a:hover, a:active {outline: none;}
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+  content: none;
+}
 
-small {font-size: 85%;}
+del {
+  text-decoration: line-through;
+}
 
-strong, th {font-weight: bold;}
+abbr[title], dfn[title] {
+  border-bottom: 1px dotted currentColor;
+  cursor: help;
+}
 
-td, td img {vertical-align: top;}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: inherit;
+}
 
-sub, sup {font-size: 75%; line-height: 0; position: relative;}
-sup {top: -0.5em;}
-sub {bottom: -0.25em;}
+th {
+  font-weight: bold;
+  vertical-align: bottom;
+}
 
-pre, code, kbd, samp {font-family: monospace, sans-serif;}
+td {
+  font-weight: normal;
+  vertical-align: top;
+}
+
+hr {
+  display: block;
+  height: 8px;
+  border: 0;
+  margin: 1.75rem 0;
+  padding: 0;
+  background-color: var(--accent-primary);
+  opacity: var(--stitch-opacity);
+  -webkit-mask-image: var(--stitch-running);
+  mask-image: var(--stitch-running);
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 26px 8px;
+  mask-size: 26px 8px;
+}
+
+input, select {
+  vertical-align: middle;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+input[type="radio"] {
+  vertical-align: text-bottom;
+}
+
+input[type="checkbox"] {
+  vertical-align: bottom;
+}
+
+select, input, textarea {
+  font: inherit;
+}
+
+small {
+  font-size: 85%;
+}
+
+strong, th {
+  font-weight: bold;
+}
+
+td, td img {
+  vertical-align: top;
+}
+
+sub, sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+}
+
+sup { top: -0.5em; }
+sub { bottom: -0.25em; }
+
+pre, code, kbd, samp {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
 
 .clickable,
-label, 
-input[type=button], 
-input[type=submit], 
-button {cursor: pointer;}
+label,
+input[type=button],
+input[type=submit],
+button {
+  cursor: pointer;
+}
 
-button, input, select, textarea {margin: 0;}
+button, input, select, textarea {
+  margin: 0;
+}
 
-/* My comment */
-
-* {
-  font-weight: lighter;
-  line-height: 140%;
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  &::before, &::after {
-    box-sizing: border-box;
-  }
-  @include m.for-size(small-phone) {
-    word-break: break-all;
-  }
 }
 
 body {
-  @include m.for-size(devices) {
-    font-size: 16px;
-  }
-  @include m.for-size(laptop) {
-    font-size: 20px;
-  }
+  font-family: v.$bodyFontFamily;
+  font-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+  font-weight: 400;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+  border-radius: 3px;
 }
 
 a {
@@ -142,4 +192,18 @@ details, h1, h2, h3, h4, h5, h6, dl, dt, dd, ol, ul, li, p, blockquote {
   }
 }
 
-ol { margin-left: 1.25em; list-style: decimal outside none; }
+ol {
+  margin-left: 1.25em;
+  list-style: decimal outside none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
