@@ -81,7 +81,7 @@ layout: base.njk
   <h2 class="title title_2">{{ exhibitions_title }}</h2>
   <dl class="list-define">
     {% for item in exhibitions %}
-      <dt class="list-define__term">{{ item.year }} — {{ item.title }}</dt>
+      <dt class="list-define__term">{{ item.year }} {% if lang == "en" %}—{% else %}–{% endif %} {{ item.title }}</dt>
       <dd class="list-define__defines">{{ item.details | markdown | safe }}</dd>
     {% endfor %}
   </dl>

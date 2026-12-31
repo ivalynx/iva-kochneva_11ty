@@ -27,7 +27,7 @@ gallery:
 
 Developed in June 2024 during the online art residency *«How Are You?»*, this project comprises an original counted-embroidery pattern and a wearable garment prototype demonstrating how archaic protective motifs can be stitched onto everyday clothing as a discreet, personal talisman.
 
-Positioned over the left chest of a lavender linen shirt, the compact motif depicts an ancient chthonic deity in the traditional *Oranta* pose—arms raised in a gesture of intercession and shelter—rendered in a six-color rainbow spectrum. Accompanying the pattern is the following artist reflection:
+Positioned over the left chest of a lavender linen shirt, the compact motif depicts an ancient chthonic deity in the traditional *Oranta* pose — arms raised in a gesture of intercession and shelter — rendered in a six-color rainbow spectrum. Accompanying the pattern is the following artist reflection:
 
 > “It seems there is no one left for us to pray to. Yet there is still someone we can turn to for help. Depicted in the Oranta pose, this ancient chthonic deity can come to our aid. And I believe it will stand up for us.”
 

@@ -29,8 +29,8 @@ exhibitions:
     details: "Varna, Bulgaria (community exhibition debut). Exhibited work: *The Plea (Supplication)*."
 ---
 
-My textile works are a way to reveal and explain myself—like an identity card where what truly matters hides behind words. As a neurodivergent, bisexual woman, artist, and migrant—so similar to others yet painfully different—I create multi-layered pieces addressed to everyone I may come into contact with.
+My textile works are a way to reveal and explain myself — like an identity card where what truly matters hides behind words. As a neurodivergent, bisexual woman, artist, and migrant — so similar to others yet painfully different — I create multi-layered pieces addressed to everyone I may come into contact with.
 
-I stitch with new threads on reclaimed secondhand natural fabrics. Choosing these materials is both a physical necessity—due to sensory sensitivity and an allergy to synthetics—and an awareness that they carry deeper meaning through their past lives, and perhaps a touch of protective folk magic. Organic fabric is mortal, just like a human body, reminding us of the value of the present moment, while hand sewing calms the mind, bridges calculation with spontaneity, and grants the right to undo a mistake.
+I stitch with new threads on reclaimed secondhand natural fabrics. Choosing these materials is both a physical necessity — due to sensory sensitivity and an allergy to synthetics — and an awareness that they carry deeper meaning through their past lives, and perhaps a touch of protective folk magic. Organic fabric is mortal, just like a human body, reminding us of the value of the present moment, while hand sewing calms the mind, bridges calculation with spontaneity, and grants the right to undo a mistake.
 
-Within disappearing traditional techniques, I preserve the unfulfilled—the memory of unnamed people in place of painful family ties—while raw, unraveled fabric offers hope for healing and continuation.
+Within disappearing traditional techniques, I preserve the unfulfilled — the memory of unnamed people in place of painful family ties — while raw, unraveled fabric offers hope for healing and continuation.

@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="site-footer__inner">
-    <p class="footer__copy">© 2023 — 2026 {{ my_name }} / IvaLynx</p>
+    <p class="footer__copy">© {% if lang == "bg" %}2023 – 2026{% else %}2023–2026{% endif %} {{ my_name }} / IvaLynx</p>
     <nav class="footer__nav" aria-label="{{ footer_nav_label }}">
       <a href="{{ privacy_policy_link }}" class="footer__link">{{ privacy_policy_text }}</a>
       <button type="button" class="footer__cookie-btn" data-open-cookie-settings>{{ cookie_settings_label }}</button>

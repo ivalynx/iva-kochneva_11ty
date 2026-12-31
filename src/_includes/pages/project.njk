@@ -48,7 +48,8 @@ layout: base.njk
         {% elseif meta and meta.caption_text %}
           {% set alt_text = project_name + ": " + meta.caption_text %}
         {% elseif images_list.length > 1 %}
-          {% set alt_text = project_name + " — " + loop.index %}
+          {% set alt_dash = " — " if lang == "en" else " – " %}
+          {% set alt_text = project_name + alt_dash + loop.index %}
         {% else %}
           {% set alt_text = project_name %}
         {% endif %}
