@@ -1,7 +1,10 @@
-.contacts-item {
-}
 .contacts-item__img {
+  display: block;
 }
+
 .contacts-item__link {
+  display: inline-block;
+  padding-block: 0.25rem;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }

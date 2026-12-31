@@ -1,8 +1,17 @@
 .contacts {
   display: grid;
   grid-template-columns: 30px 1fr;
-  gap: 1.25rem;
-  dd, dt {
+  column-gap: 0.9rem;
+  row-gap: 0.75rem;
+  align-items: center;
+
+  dt,
+  dd {
     margin-bottom: 0;
+  }
+
+  dt {
+    display: grid;
+    place-items: center;
   }
 }
