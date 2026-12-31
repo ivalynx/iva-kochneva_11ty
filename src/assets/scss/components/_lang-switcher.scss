@@ -23,17 +23,18 @@
   &__summary {
     display: flex;
     align-items: center;
-    gap: 8px;
-    height: 36px;
-    padding: 0 12px;
+    gap: 0.4rem;
+    height: 40px;
+    padding: 0 0.75rem;
     list-style: none;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 0.875rem;
     font-weight: 600;
+    line-height: 1;
     color: var(--text-primary);
     background-color: var(--surface-card);
     border: 1px solid var(--border-subtle);
-    border-radius: 6px;
+    border-radius: var(--radius-control);
     transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     user-select: none;
 
@@ -47,32 +48,36 @@
     &::-webkit-details-marker {
       display: none;
     }
+
+    &::marker {
+      content: '';
+    }
   }
 
   &__arrow {
-    font-size: 2em;
-    line-height: 0.5;
+    display: block;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
     transition: transform 0.2s ease;
-    display: inline-block;
-    margin-left: -0.3em;
-    margin-right: -0.3em;
   }
 
   &__list {
     position: absolute;
     top: calc(100% + 6px);
     right: 0;
-    min-width: 72px;
+    min-width: 76px;
     margin: 0;
-    padding: 4px;
+    padding: 0.25rem;
     list-style: none;
-    background-color: var(--surface-card);
-    backdrop-filter: blur(8px);
+    background-color: var(--surface-elevated);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border: 1px solid var(--border-strong);
-    border-radius: 6px;
+    border-radius: var(--radius-control);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
-    z-index: 100;
-    animation: langFadeIn 0.2s ease-out;
+    z-index: var(--z-dropdown);
+    animation: langfadein 0.2s ease-out;
   }
 
   &__item {
@@ -85,11 +90,12 @@
 
   &__link {
     display: block;
-    padding: 8px 12px;
+    padding: 0.5rem 0.75rem;
     text-decoration: none;
     color: var(--text-primary);
-    font-size: 1em;
+    font-size: 0.875rem;
     font-weight: 500;
+    line-height: 1.25;
     border-radius: 4px;
     transition: background-color 0.2s ease, color 0.2s ease;
 
@@ -101,7 +107,7 @@
   }
 }
 
-@keyframes langFadeIn {
+@keyframes langfadein {
   from {
     opacity: 0;
     transform: translateY(-5px);
