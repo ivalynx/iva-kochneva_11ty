@@ -1,10 +1,25 @@
 @use 'template/container';
 @use 'template/section';
 
+html {
+  scroll-padding-top: calc(var(--header-height) + 1.25rem);
+}
+
+.section[id],
+h1[id],
+h2[id],
+h3[id] {
+  scroll-margin-top: calc(var(--header-height) + 1.25rem);
+}
+
 body {
   position: relative;
   isolation: isolate;
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: clip;
   background-color: var(--bg-linen);
   color: var(--text-primary);
   transition: background-color 0.25s ease, color 0.25s ease;
@@ -18,7 +33,7 @@ body {
   }
 
   &::before {
-    z-index: -2;
+    z-index: var(--z-bg-texture);
     background-image: url(../img/linen-weave.webp);
     background-repeat: repeat;
     background-size: 320px 320px;
@@ -27,20 +42,29 @@ body {
   }
 
   &::after {
-    z-index: -1;
+    z-index: var(--z-bg-overlay);
     background-color: var(--bg-overlay);
     transition: background-color 0.25s ease;
   }
 }
 
+.site-main {
+  flex: 1 0 auto;
+  width: 100%;
+  padding-block: var(--section-gap);
+}
+
+@mixin dark-linen-filter {
+  filter: invert(0.9) hue-rotate(180deg) brightness(0.36) contrast(1.08);
+  opacity: 0.38;
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) body::before {
-    filter: invert(0.9) hue-rotate(180deg) brightness(0.42) contrast(1.1);
-    opacity: 0.45;
+    @include dark-linen-filter;
   }
 }
 
 :root[data-theme="dark"] body::before {
-  filter: invert(0.9) hue-rotate(180deg) brightness(0.42) contrast(1.1);
-  opacity: 0.45;
+  @include dark-linen-filter;
 }
