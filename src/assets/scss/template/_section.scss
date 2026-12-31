@@ -1,33 +1,48 @@
-@use '../mixin' as m;
-
 .section {
-  width: 100%;
-  margin-top: 0;
-  margin-right: auto;
-  margin-left: auto;
-  margin-bottom: 1.5em;
-  padding: 1.25em 1em;
+  position: relative;
+  width: calc(100% - var(--page-gutter) * 2);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--section-pad-y) var(--section-pad-x);
   background-color: var(--surface-main);
   border: 1px solid var(--border-subtle);
-  border-radius: 8px;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
   transition: background-color 0.25s ease, border-color 0.25s ease;
-
-  @include m.for-size(laptop) {
-    max-width: calc(100% - 8.33% * 2);
-    margin-right: 8.33%;
-    margin-left: 8.33%;
-    padding: 1.5em 2em;
-  }
 }
 
-/* Отдельный оттенок для шапки */
-.header.section {
-  background-color: var(--surface-header);
-  margin-top: 1.5em;
+.section + .section {
+  margin-top: var(--section-gap);
 }
 
-/* Отдельный оттенок для блока контактов и подвала */
-#contacts.section,
-footer .section {
+.section + .section::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--section-gap) / -2 - 4px);
+  left: 1rem;
+  right: 1rem;
+  height: 8px;
+  background-color: var(--accent-primary);
+  opacity: var(--stitch-opacity);
+  pointer-events: none;
+  -webkit-mask-image: var(--stitch-running);
+  mask-image: var(--stitch-running);
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 26px 8px;
+  mask-size: 26px 8px;
+}
+
+#contacts.section {
   background-color: var(--surface-footer);
+}
+
+/* Comfortable reading measure for long text blocks */
+.art-statement__body,
+.art-bio__body,
+.project__description,
+.media-split__body {
+  max-width: 72ch;
 }
