@@ -15,26 +15,6 @@
   margin-top: var(--section-gap);
 }
 
-.section + .section::before {
-  content: "";
-  position: absolute;
-  top: calc(var(--section-gap) / -2 - 4px);
-  left: 1rem;
-  right: 1rem;
-  height: 8px;
-  background-color: var(--accent-primary);
-  opacity: var(--stitch-opacity);
-  pointer-events: none;
-  -webkit-mask-image: var(--stitch-running);
-  mask-image: var(--stitch-running);
-  -webkit-mask-repeat: repeat-x;
-  mask-repeat: repeat-x;
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-size: 26px 8px;
-  mask-size: 26px 8px;
-}
-
 .contacts-section.section {
   background-color: var(--surface-footer);
 }
