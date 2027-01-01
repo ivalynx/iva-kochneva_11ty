@@ -14,10 +14,11 @@
   --gallery-gap: clamp(1.25rem, 0.85rem + 1.1vw, 3rem);
   --details-pad-y: clamp(0.75rem, 0.62rem + 0.4vw, 1.5rem);
   --details-pad-x: clamp(1rem, 0.8rem + 0.7vw, 2.25rem);
-  --header-height: clamp(5.75rem, 5.2rem + 0.6vw, 6.5rem);
+  --header-height: clamp(3.625rem, 3.35rem + 0.55vw, 5.25rem);
 
   /* Fluid icon, logo & control scale */
-  --logo-w: clamp(1.75rem, 1.48rem + 0.75vw, 3.5rem);
+  --logo-w: clamp(2.75rem, 2.3rem + 1.4vw, 4.625rem);
+  --logo-w-compact: clamp(1.75rem, 1.55rem + 0.45vw, 2.75rem);
   --logo-gap: clamp(0.5rem, 0.42rem + 0.25vw, 1.125rem);
   --control-size: clamp(2.625rem, 2.48rem + 0.35vw, 3.375rem);
   --control-pad-x: clamp(0.75rem, 0.62rem + 0.35vw, 1.375rem);
@@ -70,12 +71,6 @@
   --stitch-running: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 8' width='26' height='8'%3E%3Cpath d='M3 4 Q9 2.9 15 4' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M19 4.2 L25 4.2' fill='none' stroke='%23000' stroke-width='0.9' stroke-linecap='round' stroke-opacity='0.32'/%3E%3C/svg%3E");
   --stitch-edge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 4' width='16' height='4'%3E%3Cpath d='M2 2 L10 2' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E");
   --stitch-medallion: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 12' width='44' height='12'%3E%3Cpath d='M3.5 2.5 L10.5 9.5 M10.5 2.5 L3.5 9.5 M33.5 2.5 L40.5 9.5 M40.5 2.5 L33.5 9.5' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M18 2 L26 10 M26 2 L18 10' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
-}
-
-@media screen and (min-width: 1024px) {
-  :root {
-    --header-height: clamp(4.5rem, 4.1rem + 0.75vw, 6rem);
-  }
 }
 
 @media screen and (min-width: 2400px) {

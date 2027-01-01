@@ -1,4 +1,5 @@
-<header class="site-header">
+<div class="header-sentinel" id="header-sentinel" aria-hidden="true"></div>
+<header class="site-header" id="site-header">
   <div class="site-header__inner">
     <a href="{{ "/" | locale_url }}" class="logotype">
       <svg width="74" height="102" viewBox="0 0 74 102" fill="none" xmlns="http://www.w3.org/2000/svg" class="logotype__img" aria-hidden="true">
@@ -272,6 +273,43 @@
       mqTabletWide.addEventListener('change', function (event) {
         if (event.matches) closeMenu(false);
       });
+    }
+
+    var siteHeader = document.getElementById('site-header');
+    var headerSentinel = document.getElementById('header-sentinel');
+    if (siteHeader && headerSentinel && 'IntersectionObserver' in window) {
+      var sentinelVisible = true;
+
+      function hasScrollRoom() {
+        return document.documentElement.scrollHeight - window.innerHeight > 180;
+      }
+
+      function syncHeaderCompact(isSentinelVisible) {
+        sentinelVisible = isSentinelVisible;
+        if (document.documentElement.classList.contains('menu-open')) return;
+        if (isSentinelVisible) {
+          siteHeader.classList.remove('site-header_compact');
+        } else if (hasScrollRoom()) {
+          siteHeader.classList.add('site-header_compact');
+        }
+      }
+
+      var observer = new IntersectionObserver(
+        function (entries) {
+          if (!entries.length) return;
+          syncHeaderCompact(entries[0].isIntersecting);
+        },
+        { threshold: 0 }
+      );
+      observer.observe(headerSentinel);
+
+      window.addEventListener('resize', function () {
+        if (siteHeader.classList.contains('site-header_compact') && !hasScrollRoom() && window.scrollY <= 48) {
+          siteHeader.classList.remove('site-header_compact');
+        } else if (!sentinelVisible && hasScrollRoom()) {
+          siteHeader.classList.add('site-header_compact');
+        }
+      }, { passive: true });
     }
   })();
 </script>
