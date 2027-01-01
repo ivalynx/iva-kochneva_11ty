@@ -71,17 +71,3 @@ layout: base.njk
   </ul>
 </section>
 {% endif %}
-
-{% if contact_title or contact_intro %}
-<section class="section callout" aria-labelledby="contact-cta-title">
-  {% if contact_title %}
-    <h2 class="title title_2" id="contact-cta-title">{{ contact_title }}</h2>
-  {% endif %}
-  {% if contact_intro %}
-    <p class="callout__text">{{ contact_intro }}</p>
-  {% endif %}
-  {% if contact_form_note %}
-    <p class="callout__note">{{ contact_form_note }}</p>
-  {% endif %}
-</section>
-{% endif %}
