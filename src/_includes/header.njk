@@ -13,8 +13,9 @@
     <div class="header__controls">
       <button
         type="button"
-        class="theme-toggle"
+        class="theme-toggle theme-toggle_header"
         id="theme-toggle"
+        data-theme-toggle
         aria-label="{{ theme_toggle_to_dark }}"
         title="{{ theme_toggle_to_dark }}"
         data-label-dark="{{ theme_toggle_to_dark }}"
@@ -69,6 +70,20 @@
           </ul>
         </details>
       </nav>
+      <button
+        type="button"
+        class="burger-button"
+        id="burger-open"
+        aria-expanded="false"
+        aria-controls="main-menu"
+        aria-label="{{ menu_open_label }}"
+      >
+        <svg class="burger-button__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
     </div>
 
 {% macro renderNavListItem(entry) %}
@@ -83,22 +98,65 @@
 {% endmacro %}
 
 {% set navPages = collections.all | eleventyNavigation %}
-    <nav class="main-menu" aria-label="{{ main_nav_label }}">
+    <nav class="main-menu" id="main-menu" aria-label="{{ main_nav_label }}">
+      <div class="main-menu__drawer-header">
+        <span class="main-menu__drawer-brand">{{ my_name }}</span>
+        <button
+          type="button"
+          class="burger-button burger-button_close"
+          id="burger-close"
+          aria-label="{{ menu_close_label }}"
+        >
+          <svg class="burger-button__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
       <ul>
         {%- for entry in navPages %}
           {% if entry.url.startsWith("/" + page.lang + "/") or (page.lang == "bg" and not entry.url.startsWith("/en/") and not entry.url.startsWith("/ru/")) %}
             {{ renderNavListItem(entry) }}
           {% endif %}
         {%- endfor -%}
+        <li class="main-menu__item main-menu__item_mobile-only">
+          <a href="#contacts">{{ contacts_nav_label }}</a>
+        </li>
       </ul>
+      <div class="main-menu__drawer-footer">
+        <button
+          type="button"
+          class="theme-toggle theme-toggle_drawer"
+          data-theme-toggle
+          aria-label="{{ theme_toggle_to_dark }}"
+          data-label-dark="{{ theme_toggle_to_dark }}"
+          data-label-light="{{ theme_toggle_to_light }}"
+        >
+          <svg class="theme-toggle__icon theme-toggle__icon_moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon_sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="theme-toggle__label">{{ theme_toggle_to_dark }}</span>
+        </button>
+      </div>
     </nav>
   </div>
 </header>
 
 <script>
   (function () {
-    var btn = document.getElementById('theme-toggle');
-    if (btn) {
+    var themeButtons = document.querySelectorAll('[data-theme-toggle]');
+    if (themeButtons.length) {
       var mqDark = window.matchMedia('(prefers-color-scheme: dark)');
 
       function getEffectiveTheme() {
@@ -107,31 +165,39 @@
         return mqDark.matches ? 'dark' : 'light';
       }
 
-      function syncButtonState() {
+      function syncThemeButtons() {
         var isDark = getEffectiveTheme() === 'dark';
-        var label = isDark ? btn.dataset.labelLight : btn.dataset.labelDark;
-        btn.setAttribute('aria-pressed', String(isDark));
-        btn.setAttribute('aria-label', label);
-        btn.setAttribute('title', label);
+        themeButtons.forEach(function (btn) {
+          var label = isDark ? btn.dataset.labelLight : btn.dataset.labelDark;
+          btn.setAttribute('aria-pressed', String(isDark));
+          btn.setAttribute('aria-label', label);
+          if (btn.hasAttribute('title')) {
+            btn.setAttribute('title', label);
+          }
+          var textEl = btn.querySelector('.theme-toggle__label');
+          if (textEl) textEl.textContent = label;
+        });
       }
 
-      btn.addEventListener('click', function () {
-        var nextTheme = getEffectiveTheme() === 'dark' ? 'light' : 'dark';
-        // Если выбранная тема совпала с системной, очищаем localStorage,
-        // чтобы сайт снова следовал за настройками ОС
-        var systemTheme = mqDark.matches ? 'dark' : 'light';
-        if (nextTheme === systemTheme) {
-          localStorage.removeItem('theme');
-          document.documentElement.removeAttribute('data-theme');
-        } else {
-          localStorage.setItem('theme', nextTheme);
-          document.documentElement.setAttribute('data-theme', nextTheme);
-        }
-        syncButtonState();
+      themeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var nextTheme = getEffectiveTheme() === 'dark' ? 'light' : 'dark';
+          // Если выбранная тема совпала с системной, очищаем localStorage,
+          // чтобы сайт снова следовал за настройками ОС
+          var systemTheme = mqDark.matches ? 'dark' : 'light';
+          if (nextTheme === systemTheme) {
+            localStorage.removeItem('theme');
+            document.documentElement.removeAttribute('data-theme');
+          } else {
+            localStorage.setItem('theme', nextTheme);
+            document.documentElement.setAttribute('data-theme', nextTheme);
+          }
+          syncThemeButtons();
+        });
       });
 
-      mqDark.addEventListener('change', syncButtonState);
-      syncButtonState();
+      mqDark.addEventListener('change', syncThemeButtons);
+      syncThemeButtons();
     }
 
     var switchers = document.querySelectorAll('.lang-switcher__details');
@@ -153,6 +219,58 @@
             if (summary) summary.focus();
           }
         });
+      });
+    }
+
+    var burgerOpen = document.getElementById('burger-open');
+    var burgerClose = document.getElementById('burger-close');
+    var mainMenu = document.getElementById('main-menu');
+    if (burgerOpen && mainMenu) {
+      var mqTabletWide = window.matchMedia('(min-width: 768px)');
+
+      function openMenu() {
+        mainMenu.classList.add('main-menu_open');
+        document.documentElement.classList.add('menu-open');
+        burgerOpen.setAttribute('aria-expanded', 'true');
+        if (burgerClose) burgerClose.focus();
+      }
+
+      function closeMenu(restoreFocus) {
+        if (!mainMenu.classList.contains('main-menu_open')) return;
+        mainMenu.classList.remove('main-menu_open');
+        document.documentElement.classList.remove('menu-open');
+        burgerOpen.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) burgerOpen.focus();
+      }
+
+      burgerOpen.addEventListener('click', function () {
+        if (mainMenu.classList.contains('main-menu_open')) {
+          closeMenu(true);
+        } else {
+          openMenu();
+        }
+      });
+
+      if (burgerClose) {
+        burgerClose.addEventListener('click', function () {
+          closeMenu(true);
+        });
+      }
+
+      mainMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          closeMenu(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && mainMenu.classList.contains('main-menu_open')) {
+          closeMenu(true);
+        }
+      });
+
+      mqTabletWide.addEventListener('change', function (event) {
+        if (event.matches) closeMenu(false);
       });
     }
   })();

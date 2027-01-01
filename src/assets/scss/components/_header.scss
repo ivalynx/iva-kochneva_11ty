@@ -57,17 +57,14 @@
   padding-block: clamp(0.5rem, 0.42rem + 0.22vw, 0.95rem);
   display: grid;
   grid-template-columns: auto 1fr;
-  grid-template-areas:
-    "logo controls"
-    "nav nav";
-  row-gap: clamp(0.375rem, 0.32rem + 0.16vw, 0.65rem);
-  column-gap: clamp(0.75rem, 0.6rem + 0.45vw, 1.5rem);
+  grid-template-areas: "logo controls";
+  column-gap: clamp(0.5rem, 0.4rem + 0.5vw, 1.5rem);
   align-items: center;
 
-  @include m.for-size(laptop) {
+  @include m.for-size(tablet-wide) {
     grid-template-columns: auto 1fr auto;
     grid-template-areas: "logo nav controls";
-    gap: clamp(1.25rem, 0.9rem + 0.8vw, 2.5rem);
+    gap: clamp(0.85rem, 0.5rem + 0.8vw, 2.5rem);
     padding-block: clamp(0.625rem, 0.5rem + 0.32vw, 1.15rem);
   }
 
@@ -81,16 +78,14 @@
     justify-self: end;
     display: flex;
     align-items: center;
-    gap: clamp(0.5rem, 0.42rem + 0.22vw, 0.9rem);
+    gap: clamp(0.375rem, 0.32rem + 0.2vw, 0.9rem);
   }
 
   .main-menu {
-    grid-area: nav;
-    width: 100%;
-    min-width: 0;
-
-    @include m.for-size(laptop) {
+    @include m.for-size(tablet-wide) {
+      grid-area: nav;
       width: auto;
+      min-width: 0;
       justify-self: center;
     }
   }

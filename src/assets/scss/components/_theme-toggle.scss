@@ -1,3 +1,5 @@
+@use '../mixin' as m;
+
 .theme-toggle {
   display: inline-flex;
   align-items: center;
@@ -17,6 +19,27 @@
     border-color: var(--accent-primary);
     color: var(--accent-primary);
     background-color: var(--accent-soft);
+  }
+
+  &_header {
+    display: none;
+
+    @include m.for-size(tablet-wide) {
+      display: inline-flex;
+    }
+  }
+
+  &_drawer {
+    width: 100%;
+    min-height: 48px;
+    gap: 0.65rem;
+    padding: var(--icon-pad) var(--control-pad-x);
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  &__label {
+    line-height: 1.2;
   }
 
   &__icon {
