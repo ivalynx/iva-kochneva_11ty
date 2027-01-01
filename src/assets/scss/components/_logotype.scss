@@ -16,27 +16,18 @@
 
 .logotype__img {
   flex-shrink: 0;
-  width: 28px;
-  height: 39px;
-  margin-right: 0.5rem;
-
-  @include m.for-size(laptop) {
-    width: 36px;
-    height: 50px;
-    margin-right: 0.75rem;
-  }
+  width: var(--logo-w);
+  height: auto;
+  aspect-ratio: 74 / 102;
+  margin-right: var(--logo-gap);
 }
 
 .logotype__text {
   font-family: v.$titleFontFamily;
-  font-size: 0.95rem;
+  font-size: clamp(0.95rem, 0.88rem + 0.25vw, 1.35rem);
   font-weight: 600;
   line-height: 1.12;
   word-break: keep-all;
-
-  @include m.for-size(laptop) {
-    font-size: 1.1rem;
-  }
 
   & > * {
     display: block;

@@ -3,13 +3,13 @@
 .contacts-section__layout {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  gap: var(--split-gap);
 }
 
 .contacts-section_with-intro .contacts-section__layout {
-  @include m.for-size(desktop) {
+  @include m.for-size(laptop) {
     grid-template-columns: minmax(0, 1.35fr) minmax(260px, 1fr);
-    column-gap: 2.5rem;
+    column-gap: var(--split-gap);
     align-items: start;
   }
 }
@@ -20,9 +20,9 @@
 
 .contacts {
   display: grid;
-  grid-template-columns: 30px 1fr;
-  column-gap: 0.9rem;
-  row-gap: 0.35rem;
+  grid-template-columns: calc(var(--icon-contact) + var(--icon-pad) * 2) 1fr;
+  column-gap: clamp(0.75rem, 0.6rem + 0.45vw, 1.35rem);
+  row-gap: clamp(0.35rem, 0.25rem + 0.3vw, 0.75rem);
   align-items: center;
 
   dt,
@@ -33,5 +33,6 @@
   dt {
     display: grid;
     place-items: center;
+    padding: var(--icon-pad);
   }
 }

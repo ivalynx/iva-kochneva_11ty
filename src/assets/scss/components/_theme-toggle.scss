@@ -2,9 +2,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  padding: 0;
+  min-width: var(--control-size);
+  min-height: var(--control-size);
+  padding: var(--icon-pad);
   color: var(--text-primary);
   background-color: var(--surface-card);
   border: 1px solid var(--border-subtle);
@@ -17,6 +17,12 @@
     border-color: var(--accent-primary);
     color: var(--accent-primary);
     background-color: var(--accent-soft);
+  }
+
+  &__icon {
+    width: var(--icon-sm);
+    height: var(--icon-sm);
+    flex-shrink: 0;
   }
 
   &__icon_sun {

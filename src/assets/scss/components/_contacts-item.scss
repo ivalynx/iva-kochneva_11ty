@@ -1,12 +1,15 @@
 .contacts-item__img {
   display: block;
+  width: var(--icon-contact);
+  height: var(--icon-contact);
+  object-fit: contain;
 }
 
 .contacts-item__link {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding-block: 0.25rem;
+  min-height: max(44px, var(--control-size));
+  padding-block: calc(var(--icon-pad) * 0.5);
   text-decoration: none;
   overflow-wrap: anywhere;
 }

@@ -15,9 +15,9 @@
   margin-top: 0.75em;
   display: block;
   position: relative;
-  padding-left: 1rem;
+  padding-left: calc(var(--marker-size) + clamp(0.6rem, 0.52rem + 0.22vw, 0.95rem));
   font-family: v.$titleFontFamily;
-  font-size: v.$fontSizeTitle3;
+  font-size: clamp(1.1rem, 1.02rem + 0.25vw, 1.45rem);
   font-weight: 600;
   color: var(--accent-primary);
 
@@ -26,8 +26,8 @@
     position: absolute;
     left: 0;
     top: 0.55em;
-    width: 6px;
-    height: 6px;
+    width: var(--marker-size);
+    height: var(--marker-size);
     background-color: var(--accent-primary);
   }
 
@@ -37,7 +37,7 @@
 }
 
 .list-define__defines {
-  margin-left: 1rem;
+  margin-left: calc(var(--marker-size) + clamp(0.6rem, 0.52rem + 0.22vw, 0.95rem));
   @extend %list-define__item;
   color: var(--text-primary);
 

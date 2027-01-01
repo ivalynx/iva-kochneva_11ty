@@ -1,23 +1,24 @@
 @use '../variables' as v;
 
 .project__details {
-  margin-bottom: 1.5rem;
+  margin-bottom: clamp(1.25rem, 1rem + 0.7vw, 2.25rem);
 }
 
 .project__description {
-  margin-bottom: 1.5rem;
+  margin-bottom: clamp(1.25rem, 1rem + 0.7vw, 2.25rem);
 }
 
 .project__result {
-  margin-top: 1.25rem;
-  margin-bottom: 1.75rem;
+  margin-top: clamp(1rem, 0.85rem + 0.5vw, 1.75rem);
+  margin-bottom: clamp(1.5rem, 1.2rem + 0.8vw, 2.5rem);
 }
 
 .project__result-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.65rem 1.25rem;
+  gap: clamp(0.5rem, 0.42rem + 0.2vw, 0.85rem);
+  min-height: max(44px, var(--control-size));
+  padding: var(--icon-pad) var(--control-pad-x);
   font-weight: 500;
   text-decoration: none;
   color: var(--accent-primary);
@@ -36,7 +37,7 @@
 }
 
 .project__gallery {
-  margin-top: 1.5rem;
+  margin-top: clamp(1.5rem, 1.15rem + 1vw, 3rem);
 }
 
 .note {

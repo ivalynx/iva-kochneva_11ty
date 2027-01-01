@@ -37,13 +37,13 @@
   max-width: calc(var(--container-max) + var(--page-gutter) * 2);
   margin-inline: auto;
   padding-inline: var(--page-gutter);
-  padding-top: 1.25rem;
-  padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+  padding-top: clamp(1.25rem, 1rem + 0.7vw, 2.25rem);
+  padding-bottom: max(clamp(1.25rem, 1rem + 0.7vw, 2.25rem), env(safe-area-inset-bottom));
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 0.75rem 1.5rem;
+  gap: clamp(0.75rem, 0.6rem + 0.35vw, 1.25rem) clamp(1.5rem, 1.1rem + 0.9vw, 2.75rem);
 
   @include m.for-size(phone) {
     flex-direction: column;
@@ -61,7 +61,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem 1.25rem;
+  gap: clamp(0.75rem, 0.6rem + 0.35vw, 1.25rem) clamp(1.25rem, 1rem + 0.6vw, 2.25rem);
 }
 
 .footer__cookie-btn {
