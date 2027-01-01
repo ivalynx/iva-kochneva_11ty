@@ -7,34 +7,38 @@ layout: base.njk
 {% set final_result_url = result_url or (media.result_url if media else "") %}
 
 <article class="section project">
-  <h1 class="title title_2">{{ project_name }}</h1>
+  <div class="project__top{% if content and content | trim %} project__top_split{% endif %}">
+    <div class="project__meta">
+      <h1 class="title title_2">{{ project_name }}</h1>
 
-  {% if details_list %}
-    <dl class="list-define project__details">
-      {% for item in details_list %}
-        <dt class="list-define__term">{{ item.term }}</dt>
-        {% if item.definition | is_string %}
-          <dd class="list-define__defines">{{ item.definition | markdown | safe }}</dd>
-        {% else %}
-          {% for def in item.definition %}
-            <dd class="list-define__defines">{{ def | markdown | safe }}</dd>
+      {% if details_list %}
+        <dl class="list-define project__details">
+          {% for item in details_list %}
+            <dt class="list-define__term">{{ item.term }}</dt>
+            {% if item.definition | is_string %}
+              <dd class="list-define__defines">{{ item.definition | markdown | safe }}</dd>
+            {% else %}
+              {% for def in item.definition %}
+                <dd class="list-define__defines">{{ def | markdown | safe }}</dd>
+              {% endfor %}
+            {% endif %}
           {% endfor %}
-        {% endif %}
-      {% endfor %}
-    </dl>
-  {% endif %}
+        </dl>
+      {% endif %}
 
-  {% if content and content | trim %}
-    <div class="project__description">
-      {{ content | safe }}
+      {% if final_result_url %}
+        <p class="project__result">
+          <a href="{{ final_result_url }}" class="project__result-link" target="_blank" rel="nofollow noopener noreferrer">{{ result_label or view_project_label }}</a>
+        </p>
+      {% endif %}
     </div>
-  {% endif %}
 
-  {% if final_result_url %}
-    <p class="project__result">
-      <a href="{{ final_result_url }}" class="project__result-link" target="_blank" rel="nofollow noopener noreferrer">{{ result_label or view_project_label }}</a>
-    </p>
-  {% endif %}
+    {% if content and content | trim %}
+      <div class="project__description">
+        {{ content | safe }}
+      </div>
+    {% endif %}
+  </div>
 
   {% set images_list = media.images if (media and media.images and media.images.length) else [] %}
   {% if images_list.length %}

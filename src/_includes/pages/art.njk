@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 
-<article class="section art-statement" id="statement">
+<article class="section section_split art-statement" id="statement">
   <h1 class="title title_2">{{ statement_title or page_title or title }}</h1>
   <div class="art-statement__body">
     {{ content | safe }}
@@ -10,7 +10,7 @@ layout: base.njk
 </article>
 
 {% if bio_text %}
-<section class="section art-bio" id="bio">
+<section class="section section_split art-bio" id="bio">
   <h2 class="title title_2">{{ bio_title }}</h2>
   <div class="art-bio__body">
     {{ bio_text | markdown | safe }}
@@ -77,7 +77,7 @@ layout: base.njk
 {% endif %}
 
 {% if exhibitions %}
-<section class="section art-exhibitions" id="exhibitions">
+<section class="section section_split art-exhibitions" id="exhibitions">
   <h2 class="title title_2">{{ exhibitions_title }}</h2>
   <dl class="list-define">
     {% for item in exhibitions %}

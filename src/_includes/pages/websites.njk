@@ -2,31 +2,33 @@
 layout: base.njk
 ---
 
-<article class="section" id="advantages">
+<article class="section section_split" id="advantages">
   {% if page_title %}
     <h1 class="title title_2">{{ page_title }}</h1>
   {% endif %}
-  {% if intro_text %}
-    <p>{{ intro_text }}</p>
-  {% endif %}
-  <p>{{ advantages_before }}</p>
-  <details class="details">
-    <summary class="details__summary">
-    {{ advantages_block.summary }}
-    </summary>
-    <dl class="details__info list-define">
-      {% for entry in advantages_block.items %}
-      <dt class="list-define__term">{{ entry.term }}</dt>
-      <dd class="list-define__defines">{{ entry.definition }}</dd>
-      {% endfor %}
-    </dl>
-  </details>
-  {% if advantages_after %}
-    {{ advantages_after | markdown | safe }}
-  {% endif %}
+  <div class="section__body">
+    {% if intro_text %}
+      <p>{{ intro_text }}</p>
+    {% endif %}
+    <p>{{ advantages_before }}</p>
+    <details class="details">
+      <summary class="details__summary">
+      {{ advantages_block.summary }}
+      </summary>
+      <dl class="details__info list-define">
+        {% for entry in advantages_block.items %}
+        <dt class="list-define__term">{{ entry.term }}</dt>
+        <dd class="list-define__defines">{{ entry.definition }}</dd>
+        {% endfor %}
+      </dl>
+    </details>
+    {% if advantages_after %}
+      {{ advantages_after | markdown | safe }}
+    {% endif %}
+  </div>
 </article>
 
-<article class="section" id="services">
+<article class="section section_split" id="services">
   <h2 class="title title_2">{{ services_before }}</h2>
   
   <dl class="list-define">
@@ -62,31 +64,33 @@ layout: base.njk
 </article>
 
 {% if prices_list or prices_intro %}
-<article class="section" id="prices">
+<article class="section section_split" id="prices">
   <h2 class="title title_2">{{ prices_title }}</h2>
-  {% if prices_intro %}
-    {{ prices_intro | markdown | safe }}
-  {% endif %}
-  {% if prices_list %}
-  <dl>
-    {% for group in prices_list %}
-      <dt class="title title_3">{{ group.title }}</dt>
-      <dd>
-        {% if group.desc %}
-          {{ group.desc | safe }}
-        {% endif %}
-        {% if group.items %}
-          <dl class="list-define">
-            {% for tariff in group.items %}
-              <dt class="list-define__term title title_4">{{ tariff.title }}</dt>
-              <dd class="list-define__defines">{{ tariff.desc | safe }}</dd>
-            {% endfor %}
-          </dl>
-        {% endif %}
-      </dd>
-    {% endfor %}
-  </dl>
-  {% endif %}
+  <div class="section__body">
+    {% if prices_intro %}
+      {{ prices_intro | markdown | safe }}
+    {% endif %}
+    {% if prices_list %}
+    <dl>
+      {% for group in prices_list %}
+        <dt class="title title_3">{{ group.title }}</dt>
+        <dd>
+          {% if group.desc %}
+            {{ group.desc | safe }}
+          {% endif %}
+          {% if group.items %}
+            <dl class="list-define">
+              {% for tariff in group.items %}
+                <dt class="list-define__term title title_4">{{ tariff.title }}</dt>
+                <dd class="list-define__defines">{{ tariff.desc | safe }}</dd>
+              {% endfor %}
+            </dl>
+          {% endif %}
+        </dd>
+      {% endfor %}
+    </dl>
+    {% endif %}
+  </div>
 </article>
 {% endif %}
 

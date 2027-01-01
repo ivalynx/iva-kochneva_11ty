@@ -1,3 +1,5 @@
+@use '../mixin' as m;
+
 .section {
   position: relative;
   width: calc(100% - var(--page-gutter) * 2);
@@ -13,6 +15,29 @@
 
 .section + .section {
   margin-top: var(--section-gap);
+}
+
+.section_split {
+  @include m.for-size(laptop) {
+    display: grid;
+    grid-template-columns: clamp(16rem, 24%, 34rem) minmax(0, 1fr);
+    column-gap: var(--split-gap);
+    align-items: start;
+
+    > .title:first-child,
+    > h1:first-child,
+    > h2:first-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.section__body {
+  min-width: 0;
+
+  > p {
+    max-width: 72ch;
+  }
 }
 
 .contacts-section.section {

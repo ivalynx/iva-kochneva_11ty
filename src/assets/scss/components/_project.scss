@@ -1,10 +1,25 @@
 @use '../variables' as v;
+@use '../mixin' as m;
+
+.project__top_split {
+  @include m.for-size(laptop) {
+    display: grid;
+    grid-template-columns: clamp(18rem, 30%, 36rem) minmax(0, 1fr);
+    column-gap: var(--split-gap);
+    align-items: start;
+  }
+}
+
+.project__meta {
+  min-width: 0;
+}
 
 .project__details {
   margin-bottom: clamp(1.25rem, 1rem + 0.7vw, 2.25rem);
 }
 
 .project__description {
+  min-width: 0;
   margin-bottom: clamp(1.25rem, 1rem + 0.7vw, 2.25rem);
 }
 

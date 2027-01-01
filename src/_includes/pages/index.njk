@@ -24,10 +24,12 @@ layout: base.njk
         <h3 class="title title_3 card__title">
           <a href="{{ section_url }}" class="card__title-link">{{ item.title }}</a>
         </h3>
-        <p class="card__text">{{ item.desc }}</p>
-        {% if item.details %}
-          <p class="card__details">{{ item.details }}</p>
-        {% endif %}
+        <div class="card__body">
+          <p class="card__text">{{ item.desc }}</p>
+          {% if item.details %}
+            <p class="card__details">{{ item.details }}</p>
+          {% endif %}
+        </div>
         <p class="card__action">
           <a href="{{ section_url }}" class="card__link">{{ item.link_label or more }}</a>
         </p>
@@ -38,7 +40,7 @@ layout: base.njk
 {% endif %}
 
 {% if principles_list %}
-<section class="section" aria-labelledby="principles-title">
+<section class="section section_split" aria-labelledby="principles-title">
   <h2 class="title title_2" id="principles-title">{{ principles_title }}</h2>
   <dl class="list-define">
     {% for item in principles_list %}
@@ -50,7 +52,7 @@ layout: base.njk
 {% endif %}
 
 {% if workflow_steps %}
-<section class="section" aria-labelledby="workflow-title">
+<section class="section section_split" aria-labelledby="workflow-title">
   <h2 class="title title_2" id="workflow-title">{{ workflow_title }}</h2>
   <dl class="list-define">
     {% for step in workflow_steps %}
@@ -62,7 +64,7 @@ layout: base.njk
 {% endif %}
 
 {% if facts_list %}
-<section class="section" aria-labelledby="facts-title">
+<section class="section section_split" aria-labelledby="facts-title">
   <h2 class="title title_2" id="facts-title">{{ facts_title }}</h2>
   <ul class="bullet-list">
     {% for fact in facts_list %}

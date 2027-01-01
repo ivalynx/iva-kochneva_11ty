@@ -4,21 +4,43 @@
 .gallery {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2rem;
+  gap: var(--gallery-gap);
 
-  @include m.for-size(laptop) {
+  @include m.for-size(tablet-up) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+#portfolio .gallery,
+.art-projects .gallery,
+.art-group-projects .gallery {
+  @include m.for-size(desktop) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include m.for-size(ultrawide) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.project__gallery {
+  @include m.for-size(extra-wide) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include m.for-size(ultrawide) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
 .gallery__item {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: clamp(0.5rem, 0.42rem + 0.2vw, 0.85rem);
 }
 
 .project__gallery .gallery__item:first-child {
-  @include m.for-size(laptop) {
+  @include m.for-size(tablet-up) {
     grid-column: 1 / -1;
   }
 }
