@@ -14,12 +14,6 @@
     border-color: var(--accent-primary);
     box-shadow: var(--shadow-card);
   }
-
-  &_featured {
-    border-color: var(--accent-primary);
-    border-left: 4px solid var(--accent-primary);
-    background-color: var(--accent-soft);
-  }
 }
 
 .card__title {
