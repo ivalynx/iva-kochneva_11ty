@@ -2,13 +2,30 @@
 :root {
   color-scheme: light;
 
-  /* Layout scale */
-  --container-max: 1160px;
-  --page-gutter: 0.75rem;
-  --section-gap: 2.5rem;
-  --section-pad-y: 1.25rem;
-  --section-pad-x: 1rem;
-  --header-height: 92px;
+  /* Layout scale (fluid 360px -> 3440px) */
+  --container-max: 1320px;
+  --page-gutter: clamp(0.75rem, 0.35rem + 1.6vw, 3rem);
+  --section-gap: clamp(2rem, 1.4rem + 1.6vw, 4.5rem);
+  --section-pad-y: clamp(1.25rem, 0.85rem + 1.2vw, 3.25rem);
+  --section-pad-x: clamp(1rem, 0.5rem + 1.6vw, 3.75rem);
+  --split-gap: clamp(1.5rem, 1rem + 1.5vw, 4.5rem);
+  --card-pad: clamp(1rem, 0.78rem + 0.7vw, 2.25rem);
+  --grid-gap: clamp(1rem, 0.72rem + 0.85vw, 2.5rem);
+  --gallery-gap: clamp(1.25rem, 0.85rem + 1.1vw, 3rem);
+  --details-pad-y: clamp(0.75rem, 0.62rem + 0.4vw, 1.5rem);
+  --details-pad-x: clamp(1rem, 0.8rem + 0.7vw, 2.25rem);
+  --header-height: clamp(5.75rem, 5.2rem + 0.6vw, 6.5rem);
+
+  /* Fluid icon, logo & control scale */
+  --logo-w: clamp(1.75rem, 1.48rem + 0.75vw, 3.5rem);
+  --logo-gap: clamp(0.5rem, 0.42rem + 0.25vw, 1.125rem);
+  --control-size: clamp(2.625rem, 2.48rem + 0.35vw, 3.375rem);
+  --control-pad-x: clamp(0.75rem, 0.62rem + 0.35vw, 1.375rem);
+  --icon-pad: clamp(0.375rem, 0.32rem + 0.16vw, 0.6875rem);
+  --icon-xs: clamp(0.75rem, 0.7rem + 0.15vw, 1.0625rem);
+  --icon-sm: clamp(1.25rem, 1.15rem + 0.25vw, 1.625rem);
+  --icon-contact: clamp(1.375rem, 1.22rem + 0.42vw, 2.25rem);
+  --marker-size: clamp(0.375rem, 0.34rem + 0.1vw, 0.5625rem);
 
   /* Radii */
   --radius-card: 8px;
@@ -55,13 +72,21 @@
   --stitch-medallion: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 12' width='44' height='12'%3E%3Cpath d='M3.5 2.5 L10.5 9.5 M10.5 2.5 L3.5 9.5 M33.5 2.5 L40.5 9.5 M40.5 2.5 L33.5 9.5' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M18 2 L26 10 M26 2 L18 10' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 
-@media screen and (min-width: 769px) {
+@media screen and (min-width: 1024px) {
   :root {
-    --page-gutter: 2rem;
-    --section-gap: 3rem;
-    --section-pad-y: 1.75rem;
-    --section-pad-x: 2rem;
-    --header-height: 70px;
+    --header-height: clamp(4.5rem, 4.1rem + 0.75vw, 6rem);
+  }
+}
+
+@media screen and (min-width: 2400px) {
+  :root {
+    --container-max: 1800px;
+  }
+}
+
+@media screen and (min-width: 3000px) {
+  :root {
+    --container-max: 2400px;
   }
 }
 
@@ -112,16 +137,21 @@ $fontSizeLogo: 1.1rem !default;
 $fontSizeTitle2: 1.5rem !default;
 $fontSizeTitle3: 1.2rem !default;
 $fontSizeTitle4: 1rem !default;
-$fontSizeSmall: 0.85rem !default;
+$fontSizeSmall: 0.88em !default;
 $lineHeight-standart: 120% !default;
 $lineHeight-incr: 175% !default;
 
-/* Breakpoints */
-$small-phone: 320px !default;
-$phone: 480px !default;
-$tablet: 768px !default;
+/* Breakpoints (2026 6-tier scale: mobile -> tablet -> laptop -> desktop -> extra-wide -> ultrawide) */
+$small-phone: 360px !default;
+$phone: 639px !default;
+$tablet-min: 640px !default;
+$tablet-wide: 768px !default;
+$tablet: 1023px !default;
 $laptop: 1024px !default;
-$desktop: 1200px !default;
+$desktop: 1280px !default;
+$wide: 1536px !default;
+$extra-wide: 2400px !default;
+$ultrawide: 3000px !default;
 
 /* Transitions */
 $transition-speed: 0.2s !default;
